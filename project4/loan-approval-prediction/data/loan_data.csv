@@ -1,0 +1,1501 @@
+Loan_ID,Gender,Married,Dependents,Education,Self_Employed,ApplicantIncome,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History,Property_Area,Loan_Status
+LP001000,Male,Yes,2,Graduate,Yes,6993,0,119.0,360.0,1.0,Semiurban,Y
+LP001001,Male,Yes,0,Graduate,Yes,5723,3471,266.0,360.0,1.0,Rural,Y
+LP001002,Male,Yes,1,Not Graduate,No,5784,0,197.0,360.0,1.0,Urban,Y
+LP001003,Female,No,2,Not Graduate,Yes,3148,2148,119.0,360.0,,Semiurban,Y
+LP001004,Male,Yes,0,Graduate,No,9158,3651,411.0,360.0,1.0,Rural,Y
+LP001005,Female,Yes,0,Graduate,No,5061,3313,240.0,180.0,1.0,Semiurban,Y
+LP001006,Male,No,0,Graduate,No,5073,1801,209.0,300.0,1.0,Urban,Y
+LP001007,Male,Yes,3+,Not Graduate,Yes,3862,0,88.0,480.0,0.0,Rural,N
+LP001008,Female,No,3+,Not Graduate,No,1500,0,52.0,360.0,1.0,Urban,Y
+LP001009,Male,Yes,2,Not Graduate,Yes,2656,0,71.0,360.0,1.0,Rural,Y
+LP001010,Male,Yes,1,Not Graduate,No,1980,0,50.0,360.0,1.0,Semiurban,Y
+LP001011,Male,Yes,3+,Not Graduate,,3971,0,120.0,360.0,1.0,Semiurban,Y
+LP001012,Female,Yes,0,Not Graduate,No,2137,0,50.0,360.0,0.0,Urban,N
+LP001013,Male,Yes,0,Not Graduate,Yes,1500,0,50.0,360.0,1.0,Urban,Y
+LP001014,Male,No,0,Not Graduate,No,5698,2161,,300.0,1.0,Urban,Y
+LP001015,Male,Yes,0,Graduate,Yes,6135,0,95.0,360.0,1.0,Semiurban,Y
+LP001016,Male,Yes,2,Not Graduate,Yes,1500,1683,99.0,240.0,1.0,Urban,Y
+LP001017,Female,No,3+,Graduate,Yes,6221,0,183.0,360.0,1.0,Urban,Y
+LP001018,Female,Yes,0,Not Graduate,No,1773,0,59.0,360.0,0.0,Semiurban,N
+LP001019,Male,Yes,3+,Graduate,Yes,6751,0,166.0,360.0,1.0,Urban,Y
+LP001020,Female,No,3+,Not Graduate,No,2599,0,88.0,480.0,1.0,Semiurban,Y
+LP001021,Male,No,0,Graduate,Yes,5416,1597,113.0,360.0,1.0,Semiurban,Y
+LP001022,,Yes,3+,Graduate,Yes,9704,2479,240.0,240.0,1.0,Semiurban,Y
+LP001023,Male,No,1,Not Graduate,No,1913,0,56.0,300.0,0.0,Rural,N
+LP001024,Female,No,3+,Graduate,Yes,7645,0,267.0,480.0,1.0,Urban,Y
+LP001025,Male,No,3+,Graduate,No,3558,0,84.0,360.0,1.0,Rural,Y
+LP001026,Male,No,3+,Graduate,Yes,6417,0,210.0,360.0,1.0,Urban,Y
+LP001027,Female,Yes,1,Not Graduate,No,1500,0,50.0,180.0,1.0,Semiurban,Y
+LP001028,Male,No,2,Not Graduate,Yes,1507,2795,111.0,360.0,0.0,Urban,N
+LP001029,Male,Yes,2,Graduate,No,7476,0,158.0,360.0,,Urban,Y
+LP001030,Male,Yes,0,Not Graduate,Yes,3757,2326,120.0,240.0,1.0,Urban,Y
+LP001031,,,2,Graduate,No,5397,0,156.0,360.0,1.0,Urban,Y
+LP001032,Female,No,0,Graduate,Yes,3042,0,57.0,360.0,1.0,Urban,Y
+LP001033,Female,No,3+,Graduate,No,4560,0,156.0,300.0,1.0,Urban,Y
+LP001034,Female,No,1,Graduate,No,5078,4085,172.0,120.0,1.0,Rural,Y
+LP001035,Male,No,0,Not Graduate,No,4015,0,70.0,480.0,1.0,Semiurban,Y
+LP001036,Female,No,1,Graduate,No,6648,1922,193.0,360.0,1.0,Urban,Y
+LP001037,Male,,0,Not Graduate,No,2484,0,59.0,300.0,1.0,Rural,Y
+LP001038,Male,Yes,0,Not Graduate,Yes,4417,4046,254.0,360.0,1.0,Urban,Y
+LP001039,Male,Yes,3+,Graduate,No,7862,0,216.0,240.0,1.0,Semiurban,Y
+LP001040,Male,Yes,3+,Graduate,No,4321,0,134.0,360.0,0.0,Rural,N
+LP001041,Male,No,0,Not Graduate,No,3036,2996,198.0,360.0,1.0,Semiurban,Y
+LP001042,Female,Yes,2,Not Graduate,No,4963,0,98.0,360.0,1.0,Semiurban,Y
+LP001043,Female,Yes,2,Graduate,No,5041,0,165.0,180.0,0.0,Urban,N
+LP001044,Male,Yes,0,Not Graduate,No,3221,0,61.0,360.0,1.0,Semiurban,Y
+LP001045,Female,No,0,Not Graduate,No,1840,705,81.0,480.0,1.0,Rural,Y
+LP001046,Male,No,0,Not Graduate,No,4718,0,102.0,360.0,,Rural,Y
+LP001047,Male,Yes,3+,Graduate,Yes,8712,2391,196.0,360.0,,Urban,Y
+LP001048,Female,No,0,Not Graduate,No,5005,3042,254.0,300.0,1.0,Urban,Y
+LP001049,Male,No,0,Graduate,Yes,4709,3042,263.0,240.0,1.0,Urban,Y
+LP001050,Female,Yes,1,Graduate,No,9076,2446,349.0,240.0,1.0,Semiurban,Y
+LP001051,Male,No,0,Graduate,No,9129,0,302.0,360.0,1.0,Semiurban,Y
+LP001052,Male,Yes,1,Not Graduate,Yes,4732,2630,193.0,120.0,1.0,Semiurban,Y
+LP001053,Female,Yes,2,Not Graduate,Yes,3051,0,67.0,360.0,1.0,Rural,Y
+LP001054,Female,No,0,Not Graduate,,3637,0,114.0,180.0,0.0,Rural,N
+LP001055,Female,No,0,Not Graduate,Yes,3170,0,70.0,300.0,1.0,Rural,Y
+LP001056,Female,Yes,0,Graduate,Yes,6714,0,155.0,360.0,1.0,Urban,Y
+LP001057,Female,No,2,Graduate,No,8955,0,258.0,360.0,1.0,Semiurban,Y
+LP001058,Female,No,3+,Not Graduate,No,2722,1287,81.0,300.0,1.0,Urban,Y
+LP001059,Male,Yes,0,Not Graduate,No,2747,3873,228.0,360.0,1.0,Rural,Y
+LP001060,Female,Yes,0,Not Graduate,Yes,3993,1705,99.0,120.0,1.0,Urban,Y
+LP001061,Male,No,0,Graduate,No,7026,0,167.0,240.0,1.0,Urban,Y
+LP001062,Male,Yes,,Graduate,Yes,6194,0,193.0,480.0,1.0,Urban,Y
+LP001063,Female,Yes,2,Not Graduate,No,4952,1446,134.0,360.0,1.0,Rural,Y
+LP001064,Male,Yes,1,Not Graduate,Yes,3008,0,55.0,180.0,1.0,Urban,Y
+LP001065,Female,No,0,Not Graduate,No,2911,304,77.0,360.0,1.0,Rural,Y
+LP001066,Male,No,0,Graduate,Yes,6592,2891,299.0,180.0,1.0,Urban,Y
+LP001067,Female,No,,Not Graduate,No,3507,2148,141.0,360.0,1.0,Urban,Y
+LP001068,Female,No,0,Graduate,Yes,3169,1869,143.0,300.0,1.0,Urban,Y
+LP001069,Female,No,0,Not Graduate,No,2985,1296,104.0,360.0,1.0,Rural,Y
+LP001070,Female,No,1,Not Graduate,No,3258,3106,165.0,360.0,1.0,Rural,Y
+LP001071,Female,Yes,1,Not Graduate,No,6329,0,160.0,360.0,1.0,Rural,Y
+LP001072,Male,No,0,Not Graduate,No,3761,2886,,120.0,1.0,Semiurban,Y
+LP001073,Male,No,1,Not Graduate,Yes,3388,0,107.0,240.0,1.0,Urban,Y
+LP001074,Female,No,0,Not Graduate,No,1500,0,50.0,360.0,1.0,Semiurban,Y
+LP001075,Male,No,2,Not Graduate,No,3460,2590,152.0,360.0,1.0,Rural,Y
+LP001076,Female,Yes,0,Not Graduate,No,7194,0,217.0,360.0,1.0,Rural,Y
+LP001077,Male,No,0,Not Graduate,Yes,3211,0,78.0,480.0,1.0,Rural,Y
+LP001078,Male,No,3+,Graduate,No,6603,2447,293.0,,1.0,Semiurban,Y
+LP001079,Male,No,3+,Graduate,Yes,3662,0,125.0,360.0,1.0,Semiurban,Y
+LP001080,Female,No,3+,Not Graduate,Yes,5214,3627,174.0,360.0,1.0,Rural,Y
+LP001081,Female,Yes,2,Graduate,No,7582,0,159.0,120.0,1.0,Rural,Y
+LP001082,Female,No,0,Not Graduate,Yes,2135,0,50.0,360.0,1.0,Semiurban,Y
+LP001083,Male,Yes,0,Not Graduate,No,5604,0,,360.0,1.0,Rural,Y
+LP001084,Female,No,3+,Not Graduate,No,1500,3380,117.0,360.0,1.0,Rural,Y
+LP001085,Female,No,1,Not Graduate,Yes,6785,1014,219.0,300.0,1.0,Semiurban,Y
+LP001086,Male,No,2,Not Graduate,Yes,2650,2649,116.0,360.0,0.0,Semiurban,N
+LP001087,Male,Yes,3+,Graduate,No,4993,174,80.0,360.0,0.0,Urban,N
+LP001088,Female,Yes,0,Not Graduate,No,3602,906,90.0,360.0,1.0,Rural,Y
+LP001089,Female,Yes,0,Graduate,Yes,6947,1120,157.0,360.0,1.0,Semiurban,Y
+LP001090,Female,Yes,2,Graduate,No,9099,1325,251.0,360.0,1.0,Semiurban,Y
+LP001091,Female,Yes,1,Not Graduate,Yes,3016,3720,228.0,360.0,1.0,Semiurban,Y
+LP001092,Female,No,1,Graduate,Yes,3538,0,55.0,480.0,0.0,Urban,N
+LP001093,Male,No,0,Not Graduate,Yes,3841,4460,233.0,360.0,1.0,Semiurban,Y
+LP001094,Male,No,0,Not Graduate,Yes,1500,2776,72.0,360.0,1.0,Semiurban,Y
+LP001095,,No,0,Graduate,No,6519,0,125.0,360.0,1.0,Urban,Y
+LP001096,Male,Yes,2,Graduate,Yes,7563,644,161.0,360.0,1.0,Semiurban,Y
+LP001097,,No,2,Graduate,,3359,0,74.0,360.0,1.0,Semiurban,Y
+LP001098,Male,Yes,2,Graduate,Yes,7043,0,215.0,360.0,1.0,Urban,Y
+LP001099,Male,No,0,Graduate,Yes,6593,2875,302.0,360.0,1.0,Urban,Y
+LP001100,Male,Yes,0,Graduate,Yes,6692,0,183.0,360.0,1.0,Semiurban,Y
+LP001101,Female,No,,Not Graduate,Yes,2479,2848,92.0,360.0,,Semiurban,Y
+LP001102,Female,Yes,0,Not Graduate,No,3939,0,66.0,360.0,0.0,Semiurban,N
+LP001103,Female,Yes,0,Graduate,Yes,4571,0,136.0,360.0,1.0,Urban,Y
+LP001104,Female,Yes,0,Not Graduate,Yes,6298,3210,,360.0,1.0,Semiurban,Y
+LP001105,Female,Yes,,Not Graduate,No,1713,0,50.0,300.0,1.0,Rural,Y
+LP001106,Male,,0,Not Graduate,No,4484,1037,121.0,,1.0,Urban,Y
+LP001107,Male,Yes,0,Graduate,No,7574,0,165.0,360.0,1.0,Semiurban,Y
+LP001108,Male,Yes,0,Graduate,Yes,8317,0,234.0,360.0,1.0,Rural,Y
+LP001109,Male,No,0,Not Graduate,No,2268,3945,131.0,300.0,0.0,Semiurban,N
+LP001110,Male,No,,Graduate,Yes,6825,0,161.0,240.0,1.0,Semiurban,Y
+LP001111,Female,Yes,0,Graduate,No,7644,0,255.0,,1.0,Semiurban,Y
+LP001112,Female,No,0,Graduate,No,9793,0,332.0,360.0,1.0,Semiurban,Y
+LP001113,Male,Yes,0,Not Graduate,Yes,3131,0,66.0,360.0,1.0,Rural,Y
+LP001114,Male,Yes,3+,Not Graduate,No,2369,1165,110.0,360.0,0.0,Urban,N
+LP001115,Male,Yes,2,Graduate,Yes,4368,2384,186.0,360.0,,Semiurban,Y
+LP001116,Female,No,0,Graduate,No,6682,0,140.0,300.0,1.0,Urban,Y
+LP001117,Female,No,0,Not Graduate,No,3915,0,126.0,360.0,1.0,Semiurban,Y
+LP001118,Male,No,3+,Graduate,No,7654,2519,254.0,480.0,1.0,Rural,Y
+LP001119,Female,Yes,0,Graduate,Yes,8907,0,211.0,360.0,1.0,Semiurban,Y
+LP001120,Female,No,0,Not Graduate,Yes,3103,6580,270.0,180.0,1.0,Urban,Y
+LP001121,Female,Yes,0,Graduate,No,7251,0,203.0,,1.0,Urban,Y
+LP001122,Female,No,1,Not Graduate,Yes,2214,893,98.0,360.0,1.0,Semiurban,Y
+LP001123,Female,,0,Not Graduate,Yes,4223,2164,139.0,360.0,1.0,Urban,Y
+LP001124,Male,No,2,Graduate,Yes,7428,3209,345.0,360.0,1.0,Semiurban,Y
+LP001125,Male,No,0,Not Graduate,Yes,3390,1229,125.0,360.0,0.0,Rural,N
+LP001126,Female,Yes,0,Not Graduate,No,1500,1830,101.0,360.0,1.0,Rural,Y
+LP001127,,,0,Not Graduate,No,4784,2821,129.0,360.0,1.0,Urban,Y
+LP001128,Female,No,3+,Graduate,No,3508,0,116.0,360.0,1.0,Rural,Y
+LP001129,Female,No,0,Graduate,No,6346,0,135.0,180.0,1.0,Semiurban,Y
+LP001130,Male,Yes,0,Not Graduate,Yes,4077,1174,128.0,360.0,0.0,Urban,N
+LP001131,Male,No,0,Not Graduate,Yes,3730,0,59.0,360.0,1.0,Semiurban,Y
+LP001132,Female,Yes,1,Graduate,,6116,0,91.0,360.0,1.0,Semiurban,Y
+LP001133,Male,No,0,Graduate,No,3714,3036,107.0,360.0,1.0,Rural,Y
+LP001134,Male,No,0,Graduate,No,7121,0,156.0,360.0,1.0,Semiurban,Y
+LP001135,Female,No,1,Graduate,Yes,8166,4080,414.0,120.0,0.0,Urban,N
+LP001136,Female,No,3+,Not Graduate,No,1500,0,50.0,300.0,1.0,Urban,Y
+LP001137,Male,No,0,Not Graduate,No,2093,3272,121.0,480.0,1.0,Rural,Y
+LP001138,Female,Yes,2,Graduate,No,7027,3272,323.0,360.0,1.0,Rural,Y
+LP001139,Female,,0,Not Graduate,Yes,9279,3356,278.0,120.0,1.0,Rural,Y
+LP001140,Male,Yes,1,Not Graduate,No,5203,3931,274.0,240.0,1.0,Urban,Y
+LP001141,Female,Yes,0,Graduate,No,7302,0,248.0,120.0,1.0,Urban,Y
+LP001142,Female,No,2,Graduate,No,5369,0,150.0,300.0,0.0,Urban,N
+LP001143,Female,Yes,0,Not Graduate,No,4638,0,126.0,360.0,0.0,Rural,N
+LP001144,Male,No,0,Not Graduate,Yes,2340,2144,154.0,480.0,1.0,Semiurban,Y
+LP001145,Female,No,3+,Graduate,No,5029,2622,133.0,300.0,1.0,Urban,Y
+LP001146,Female,No,0,Graduate,Yes,10629,0,244.0,360.0,1.0,Rural,Y
+LP001147,Male,Yes,3+,Graduate,No,2265,0,57.0,240.0,1.0,Semiurban,Y
+LP001148,Male,No,0,Graduate,Yes,7372,80,157.0,240.0,1.0,Semiurban,Y
+LP001149,Female,Yes,0,Not Graduate,Yes,2792,4133,188.0,180.0,1.0,Semiurban,Y
+LP001150,Male,Yes,1,Not Graduate,Yes,3596,883,69.0,120.0,1.0,Semiurban,Y
+LP001151,Male,No,1,Graduate,No,4569,3519,209.0,360.0,1.0,Rural,Y
+LP001152,Female,No,0,Graduate,Yes,4539,0,112.0,300.0,0.0,Semiurban,N
+LP001153,Female,No,3+,Graduate,No,6432,2568,154.0,300.0,1.0,Urban,Y
+LP001154,Male,Yes,0,Not Graduate,No,2522,0,81.0,240.0,1.0,Rural,Y
+LP001155,Male,Yes,0,Not Graduate,No,6715,3450,253.0,180.0,1.0,Rural,Y
+LP001156,Male,No,0,Not Graduate,No,1500,2779,136.0,360.0,1.0,Rural,Y
+LP001157,Female,Yes,3+,Not Graduate,No,2507,0,57.0,360.0,1.0,Urban,Y
+LP001158,Female,No,2,Not Graduate,Yes,4778,0,80.0,360.0,1.0,Rural,Y
+LP001159,Male,Yes,1,Not Graduate,Yes,2311,0,50.0,360.0,1.0,Rural,Y
+LP001160,Male,No,3+,Not Graduate,Yes,3327,0,90.0,360.0,1.0,Semiurban,Y
+LP001161,Female,No,0,Graduate,No,7009,0,120.0,360.0,1.0,Rural,Y
+LP001162,Male,No,0,Graduate,Yes,7731,699,155.0,360.0,1.0,Semiurban,Y
+LP001163,Male,Yes,1,Graduate,Yes,5330,0,113.0,240.0,0.0,Semiurban,N
+LP001164,Female,Yes,2,Graduate,No,5050,1520,161.0,360.0,1.0,Urban,Y
+LP001165,Female,No,1,Graduate,Yes,9530,0,199.0,480.0,1.0,Rural,Y
+LP001166,Female,,0,Not Graduate,No,4107,0,117.0,360.0,1.0,Rural,Y
+LP001167,Male,No,0,Graduate,No,3478,3876,206.0,360.0,1.0,Urban,Y
+LP001168,Female,Yes,0,Graduate,Yes,10244,0,339.0,300.0,1.0,Urban,Y
+LP001169,Male,Yes,0,Graduate,No,8064,220,270.0,360.0,1.0,Semiurban,Y
+LP001170,Female,No,1,Graduate,Yes,5031,4400,277.0,480.0,1.0,Urban,Y
+LP001171,Male,,2,Graduate,No,4584,3165,117.0,360.0,1.0,Urban,Y
+LP001172,Female,No,3+,Graduate,No,7549,0,235.0,360.0,1.0,Semiurban,Y
+LP001173,Male,Yes,2,Not Graduate,Yes,2109,0,67.0,360.0,1.0,Rural,Y
+LP001174,Male,Yes,3+,Not Graduate,No,3410,0,51.0,360.0,1.0,Rural,Y
+LP001175,Female,Yes,0,Not Graduate,Yes,1963,0,50.0,360.0,1.0,Rural,Y
+LP001176,Female,Yes,1,Not Graduate,No,3121,628,72.0,240.0,1.0,Urban,Y
+LP001177,Female,No,2,Not Graduate,Yes,5948,354,180.0,360.0,1.0,Urban,Y
+LP001178,Female,Yes,3+,Graduate,Yes,5119,2696,258.0,300.0,1.0,Semiurban,Y
+LP001179,Female,Yes,1,Not Graduate,Yes,5661,346,143.0,180.0,1.0,Urban,Y
+LP001180,Male,No,1,Not Graduate,Yes,5244,0,164.0,360.0,0.0,Semiurban,N
+LP001181,Male,Yes,3+,Graduate,No,6020,0,139.0,360.0,1.0,Semiurban,Y
+LP001182,Female,No,3+,Not Graduate,No,2027,3193,172.0,360.0,1.0,Semiurban,Y
+LP001183,Male,No,0,Not Graduate,Yes,3798,1599,104.0,120.0,1.0,Urban,Y
+LP001184,Female,No,2,Graduate,No,6139,0,125.0,480.0,1.0,Semiurban,Y
+LP001185,Female,Yes,0,Graduate,Yes,5229,2670,189.0,360.0,1.0,Urban,Y
+LP001186,,Yes,0,Graduate,Yes,7324,4879,253.0,360.0,1.0,Semiurban,Y
+LP001187,Female,Yes,0,Graduate,Yes,3524,0,72.0,360.0,1.0,Semiurban,Y
+LP001188,Female,No,0,Not Graduate,No,6699,0,143.0,360.0,1.0,Urban,Y
+LP001189,Female,Yes,2,Not Graduate,Yes,3272,3382,221.0,360.0,1.0,Rural,Y
+LP001190,Male,No,0,Graduate,No,6561,1565,136.0,360.0,1.0,Urban,Y
+LP001191,Male,Yes,0,Graduate,No,5583,0,185.0,360.0,0.0,Urban,N
+LP001192,Male,No,3+,Graduate,No,5013,1615,172.0,360.0,1.0,Rural,Y
+LP001193,Female,No,0,Not Graduate,No,4774,0,165.0,360.0,1.0,Rural,Y
+LP001194,Female,Yes,1,Graduate,,6714,0,175.0,360.0,1.0,Semiurban,Y
+LP001195,Female,Yes,0,Graduate,No,4614,3849,286.0,360.0,1.0,Rural,Y
+LP001196,Female,No,0,Not Graduate,Yes,3960,0,102.0,240.0,1.0,Semiurban,Y
+LP001197,Male,Yes,3+,Graduate,Yes,7625,0,242.0,300.0,1.0,Semiurban,Y
+LP001198,Female,No,0,Not Graduate,No,4444,0,113.0,360.0,,Urban,Y
+LP001199,Female,Yes,0,Not Graduate,Yes,2256,0,50.0,240.0,1.0,Urban,Y
+LP001200,Female,No,2,Graduate,No,4879,3620,205.0,300.0,1.0,Semiurban,Y
+LP001201,Male,Yes,0,Not Graduate,No,4415,2468,110.0,120.0,1.0,Urban,Y
+LP001202,Female,Yes,3+,Graduate,,6234,0,201.0,360.0,1.0,Rural,Y
+LP001203,Female,Yes,0,Not Graduate,Yes,5416,1612,187.0,360.0,1.0,Semiurban,Y
+LP001204,Female,Yes,1,Not Graduate,No,4320,0,128.0,360.0,1.0,Semiurban,Y
+LP001205,Female,Yes,0,Graduate,Yes,5595,0,169.0,480.0,1.0,Rural,Y
+LP001206,Female,No,0,Not Graduate,No,3173,0,90.0,360.0,1.0,Urban,Y
+LP001207,,Yes,0,Graduate,No,8197,3738,330.0,360.0,1.0,Rural,Y
+LP001208,Female,No,0,Not Graduate,Yes,4720,0,88.0,360.0,1.0,Semiurban,Y
+LP001209,Male,No,,Not Graduate,No,5458,0,127.0,360.0,1.0,Semiurban,Y
+LP001210,Male,Yes,1,Graduate,Yes,6042,0,123.0,240.0,1.0,Urban,Y
+LP001211,Female,Yes,0,Graduate,No,7363,2034,177.0,240.0,1.0,Rural,Y
+LP001212,Female,No,0,Not Graduate,Yes,3986,0,107.0,360.0,1.0,Rural,Y
+LP001213,Female,No,2,Not Graduate,Yes,3304,0,68.0,360.0,0.0,Rural,N
+LP001214,Male,Yes,3+,Not Graduate,Yes,3645,0,75.0,360.0,1.0,Rural,Y
+LP001215,Female,Yes,0,Graduate,No,7190,1272,139.0,480.0,1.0,Rural,Y
+LP001216,Female,Yes,2,Not Graduate,Yes,6638,0,132.0,360.0,1.0,Urban,Y
+LP001217,Female,No,3+,Not Graduate,,1990,0,50.0,360.0,1.0,Semiurban,Y
+LP001218,,No,0,Not Graduate,Yes,1678,0,50.0,240.0,1.0,Rural,Y
+LP001219,Male,No,0,Not Graduate,Yes,5237,3687,196.0,180.0,1.0,Semiurban,Y
+LP001220,Female,Yes,2,Graduate,Yes,7248,3442,298.0,360.0,1.0,Urban,Y
+LP001221,Male,Yes,0,Not Graduate,No,3481,0,80.0,240.0,1.0,Semiurban,Y
+LP001222,Male,No,1,Not Graduate,Yes,2154,2613,91.0,360.0,1.0,Urban,Y
+LP001223,Male,No,0,Not Graduate,Yes,2484,0,80.0,360.0,1.0,Semiurban,Y
+LP001224,Female,Yes,0,Not Graduate,Yes,4962,2279,210.0,300.0,1.0,Semiurban,Y
+LP001225,Female,Yes,0,Graduate,Yes,4349,0,77.0,360.0,0.0,Semiurban,N
+LP001226,Male,No,1,Graduate,Yes,5357,0,95.0,360.0,1.0,Rural,Y
+LP001227,,No,0,Not Graduate,No,4119,0,102.0,360.0,1.0,Rural,Y
+LP001228,Male,Yes,0,Not Graduate,Yes,2654,1266,71.0,360.0,1.0,Semiurban,Y
+LP001229,Male,Yes,0,Not Graduate,Yes,3865,2867,160.0,300.0,1.0,Rural,Y
+LP001230,Male,No,3+,Graduate,No,4986,0,160.0,180.0,1.0,Urban,Y
+LP001231,Female,No,0,Graduate,Yes,5057,2848,245.0,360.0,1.0,Semiurban,Y
+LP001232,Female,No,0,Not Graduate,Yes,1500,0,50.0,360.0,1.0,Urban,Y
+LP001233,Male,Yes,0,Not Graduate,Yes,1500,1422,83.0,360.0,1.0,Semiurban,Y
+LP001234,Female,No,0,Graduate,No,5573,2966,175.0,480.0,1.0,Rural,Y
+LP001235,Male,Yes,2,Not Graduate,No,5713,3786,293.0,360.0,1.0,Rural,Y
+LP001236,Female,No,0,Graduate,No,5680,2471,268.0,360.0,1.0,Urban,Y
+LP001237,,Yes,0,Graduate,No,3994,0,114.0,240.0,1.0,Semiurban,Y
+LP001238,Female,Yes,1,Not Graduate,Yes,3472,0,114.0,240.0,1.0,Rural,Y
+LP001239,Male,No,1,Graduate,Yes,5422,0,89.0,360.0,1.0,Semiurban,Y
+LP001240,Female,Yes,3+,Not Graduate,Yes,3984,0,78.0,180.0,0.0,Urban,N
+LP001241,Female,Yes,0,Graduate,Yes,4345,0,114.0,360.0,1.0,Urban,Y
+LP001242,Male,No,,Not Graduate,Yes,4279,0,72.0,360.0,1.0,Semiurban,Y
+LP001243,Female,No,2,Graduate,No,9065,2336,227.0,360.0,1.0,Semiurban,Y
+LP001244,Male,No,0,Graduate,No,6803,0,109.0,360.0,1.0,Urban,Y
+LP001245,Female,Yes,0,Graduate,No,7380,1898,163.0,360.0,1.0,Semiurban,Y
+LP001246,Male,No,3+,Graduate,Yes,6448,2518,136.0,300.0,1.0,Urban,Y
+LP001247,Female,No,0,Not Graduate,Yes,3646,1340,128.0,240.0,1.0,Urban,Y
+LP001248,Male,Yes,0,Not Graduate,Yes,3536,0,83.0,480.0,0.0,Urban,N
+LP001249,Female,Yes,0,Graduate,No,6995,4676,328.0,240.0,1.0,Urban,Y
+LP001250,Male,No,3+,Not Graduate,Yes,4938,0,148.0,360.0,1.0,Semiurban,Y
+LP001251,Male,No,2,Not Graduate,Yes,6729,0,232.0,360.0,1.0,Rural,Y
+LP001252,Female,Yes,0,Not Graduate,Yes,2348,3808,175.0,240.0,1.0,Semiurban,Y
+LP001253,Male,Yes,0,Not Graduate,No,3775,5784,177.0,480.0,1.0,Urban,Y
+LP001254,Female,Yes,,Not Graduate,No,2287,0,50.0,360.0,1.0,Semiurban,Y
+LP001255,Male,Yes,3+,Graduate,No,4320,1600,180.0,360.0,1.0,Urban,Y
+LP001256,Male,No,1,Not Graduate,Yes,1500,0,50.0,360.0,1.0,Urban,Y
+LP001257,Male,Yes,0,Not Graduate,Yes,2711,0,59.0,360.0,1.0,Urban,Y
+LP001258,Female,No,0,Graduate,No,4481,0,72.0,480.0,0.0,Semiurban,N
+LP001259,Male,No,2,Not Graduate,,3725,3012,112.0,180.0,1.0,Urban,Y
+LP001260,Male,No,1,Graduate,Yes,9752,0,312.0,480.0,1.0,Rural,Y
+LP001261,Female,No,0,Graduate,Yes,7900,0,240.0,240.0,1.0,Urban,Y
+LP001262,Female,Yes,0,Graduate,No,4846,0,98.0,240.0,1.0,Urban,Y
+LP001263,Male,Yes,2,Not Graduate,Yes,2152,0,50.0,360.0,0.0,Semiurban,N
+LP001264,Male,Yes,3+,Not Graduate,Yes,4237,0,72.0,360.0,0.0,Urban,N
+LP001265,Male,Yes,0,Not Graduate,No,1519,5247,228.0,180.0,1.0,Semiurban,Y
+LP001266,Male,Yes,0,Not Graduate,Yes,5269,0,168.0,360.0,,Urban,N
+LP001267,Male,No,2,Not Graduate,No,2796,0,80.0,240.0,,Urban,Y
+LP001268,Female,Yes,0,Graduate,No,2573,0,84.0,360.0,0.0,Urban,N
+LP001269,Male,Yes,1,Graduate,No,8707,2328,244.0,360.0,1.0,Rural,Y
+LP001270,Female,No,0,Graduate,No,8475,108,133.0,360.0,1.0,Rural,Y
+LP001271,Male,Yes,0,Graduate,No,4801,2507,225.0,360.0,1.0,Urban,Y
+LP001272,Female,No,3+,Graduate,Yes,6093,0,130.0,360.0,1.0,Rural,Y
+LP001273,Female,Yes,1,Graduate,No,5099,3434,157.0,120.0,1.0,Urban,Y
+LP001274,Female,Yes,0,Graduate,Yes,3864,0,71.0,360.0,0.0,Rural,N
+LP001275,Male,Yes,2,Not Graduate,Yes,3286,0,111.0,360.0,1.0,Urban,Y
+LP001276,Male,No,2,Not Graduate,No,3680,0,126.0,360.0,,Semiurban,Y
+LP001277,Male,No,0,Not Graduate,Yes,4271,0,64.0,360.0,1.0,Semiurban,Y
+LP001278,Male,Yes,1,Graduate,Yes,7423,813,146.0,360.0,1.0,Urban,Y
+LP001279,Male,No,0,Not Graduate,Yes,1500,0,50.0,300.0,1.0,Urban,Y
+LP001280,Female,No,3+,Not Graduate,No,5416,2998,185.0,360.0,1.0,Rural,Y
+LP001281,,Yes,0,Graduate,No,4503,0,91.0,240.0,0.0,Rural,N
+LP001282,Male,Yes,0,Not Graduate,Yes,5826,0,163.0,360.0,0.0,Rural,N
+LP001283,Male,Yes,0,Not Graduate,No,3673,0,62.0,360.0,1.0,Semiurban,Y
+LP001284,Female,Yes,0,Not Graduate,No,5268,0,81.0,240.0,1.0,Rural,Y
+LP001285,Male,No,2,Not Graduate,No,3601,5591,186.0,360.0,1.0,Rural,Y
+LP001286,Female,Yes,0,Not Graduate,No,6133,0,119.0,,1.0,Urban,Y
+LP001287,Male,Yes,1,Not Graduate,Yes,3126,3957,225.0,360.0,1.0,Rural,Y
+LP001288,Female,Yes,0,Graduate,No,7290,4552,346.0,360.0,1.0,Semiurban,Y
+LP001289,Male,Yes,3+,Not Graduate,Yes,2052,3529,102.0,300.0,0.0,Urban,N
+LP001290,Female,Yes,3+,Graduate,No,8116,0,239.0,360.0,1.0,Urban,Y
+LP001291,Female,No,0,Graduate,No,2482,0,50.0,360.0,1.0,Semiurban,Y
+LP001292,Male,Yes,2,Not Graduate,No,1725,0,50.0,360.0,0.0,Rural,N
+LP001293,Male,No,0,Not Graduate,Yes,1500,0,50.0,300.0,0.0,Rural,N
+LP001294,Female,No,0,Not Graduate,Yes,3095,3576,130.0,,1.0,Semiurban,Y
+LP001295,Female,No,1,Graduate,Yes,9004,0,299.0,360.0,1.0,Rural,Y
+LP001296,Male,Yes,0,Not Graduate,Yes,3611,4942,217.0,360.0,1.0,Urban,Y
+LP001297,Male,Yes,0,Graduate,No,3239,0,66.0,360.0,1.0,Semiurban,Y
+LP001298,Male,Yes,0,Not Graduate,Yes,3416,3076,158.0,360.0,1.0,Rural,Y
+LP001299,Male,No,0,Graduate,Yes,5934,0,,300.0,1.0,Urban,Y
+LP001300,Female,No,0,Graduate,No,5821,543,177.0,360.0,1.0,Urban,Y
+LP001301,Female,No,0,Not Graduate,No,4504,0,87.0,360.0,1.0,Semiurban,Y
+LP001302,Male,Yes,0,Not Graduate,No,4049,0,69.0,180.0,1.0,Rural,Y
+LP001303,Female,No,0,Graduate,Yes,4120,1729,181.0,360.0,1.0,Semiurban,Y
+LP001304,Male,No,,Not Graduate,No,1911,0,56.0,360.0,1.0,Semiurban,Y
+LP001305,Male,No,3+,Not Graduate,No,3405,3932,233.0,360.0,1.0,Urban,Y
+LP001306,Female,Yes,3+,Not Graduate,Yes,2021,0,50.0,360.0,1.0,Rural,Y
+LP001307,Female,,0,Graduate,No,7008,0,,360.0,1.0,Semiurban,Y
+LP001308,Female,No,0,Graduate,Yes,4939,1310,136.0,480.0,1.0,Rural,Y
+LP001309,Male,Yes,0,Graduate,No,5785,947,101.0,300.0,1.0,Urban,Y
+LP001310,Male,Yes,1,Not Graduate,No,2669,0,65.0,120.0,0.0,Semiurban,N
+LP001311,Male,No,2,Graduate,Yes,3604,5447,,300.0,1.0,Semiurban,Y
+LP001312,Male,No,0,Not Graduate,Yes,3552,0,56.0,480.0,1.0,Rural,Y
+LP001313,Female,No,3+,Graduate,No,4600,2820,184.0,360.0,1.0,Urban,Y
+LP001314,Female,Yes,0,Graduate,Yes,5775,2168,212.0,240.0,1.0,Rural,Y
+LP001315,Female,No,2,Graduate,Yes,7228,3636,304.0,120.0,1.0,Semiurban,Y
+LP001316,Male,No,0,Graduate,Yes,4938,1636,181.0,360.0,1.0,Semiurban,Y
+LP001317,Male,No,2,Graduate,Yes,5449,0,167.0,360.0,0.0,Semiurban,N
+LP001318,Male,No,2,Not Graduate,Yes,1500,0,50.0,300.0,1.0,Rural,Y
+LP001319,Male,Yes,2,Not Graduate,Yes,1500,4550,185.0,180.0,1.0,Semiurban,Y
+LP001320,Male,No,3+,Not Graduate,No,5967,0,101.0,240.0,1.0,Urban,Y
+LP001321,Female,No,2,Graduate,Yes,5501,0,97.0,360.0,1.0,Rural,Y
+LP001322,Female,Yes,0,Not Graduate,Yes,4364,0,100.0,360.0,1.0,Rural,Y
+LP001323,Female,Yes,0,Graduate,Yes,6622,0,220.0,360.0,1.0,Semiurban,Y
+LP001324,Female,No,1,Graduate,No,12157,4179,281.0,360.0,1.0,Urban,Y
+LP001325,Male,No,0,Graduate,No,5744,1066,136.0,360.0,,Semiurban,Y
+LP001326,Male,Yes,1,Graduate,No,2787,2805,181.0,180.0,1.0,Rural,Y
+LP001327,Female,Yes,0,Not Graduate,No,2365,366,50.0,360.0,1.0,Semiurban,Y
+LP001328,Female,No,0,Not Graduate,Yes,2530,0,58.0,360.0,1.0,Urban,Y
+LP001329,Female,Yes,1,Not Graduate,No,1877,0,50.0,300.0,1.0,Rural,Y
+LP001330,Female,No,2,Graduate,Yes,9374,3822,256.0,360.0,1.0,Semiurban,Y
+LP001331,Female,Yes,0,Graduate,No,5984,0,175.0,360.0,0.0,Urban,N
+LP001332,Male,No,0,Graduate,No,8959,0,208.0,480.0,1.0,Semiurban,Y
+LP001333,Female,No,1,Graduate,No,6154,0,182.0,360.0,1.0,Rural,Y
+LP001334,Male,Yes,2,Graduate,Yes,4277,0,,360.0,1.0,Semiurban,Y
+LP001335,Male,No,0,Not Graduate,No,5784,0,102.0,360.0,1.0,Semiurban,Y
+LP001336,Female,Yes,0,Not Graduate,No,4308,944,92.0,360.0,1.0,Urban,Y
+LP001337,,Yes,2,Not Graduate,No,3214,1186,144.0,360.0,1.0,Rural,Y
+LP001338,Male,No,0,Graduate,Yes,3234,0,99.0,,0.0,Semiurban,N
+LP001339,Female,Yes,2,Graduate,No,7852,5364,225.0,360.0,1.0,Semiurban,Y
+LP001340,Female,Yes,0,Not Graduate,Yes,1500,3344,110.0,480.0,1.0,Semiurban,Y
+LP001341,Male,No,0,Not Graduate,Yes,2524,1769,124.0,360.0,1.0,Semiurban,Y
+LP001342,Male,No,0,Graduate,,4815,1204,178.0,240.0,1.0,Urban,Y
+LP001343,,Yes,1,Not Graduate,Yes,3572,0,104.0,240.0,1.0,Urban,Y
+LP001344,Female,No,2,Not Graduate,Yes,2253,2905,110.0,300.0,1.0,Urban,Y
+LP001345,Male,,0,Not Graduate,Yes,3424,0,111.0,360.0,1.0,Rural,Y
+LP001346,Female,Yes,0,Not Graduate,No,3141,0,87.0,480.0,1.0,Urban,Y
+LP001347,Female,No,3+,Graduate,No,4184,0,123.0,120.0,1.0,Semiurban,Y
+LP001348,Female,No,0,Graduate,No,4846,3633,287.0,240.0,1.0,Semiurban,Y
+LP001349,Male,Yes,3+,Not Graduate,Yes,4251,0,134.0,360.0,1.0,Semiurban,Y
+LP001350,Male,Yes,0,Not Graduate,Yes,2033,0,50.0,360.0,0.0,Semiurban,N
+LP001351,Female,No,0,Not Graduate,No,3648,0,83.0,240.0,1.0,Urban,Y
+LP001352,Male,Yes,0,Graduate,,7502,0,157.0,180.0,1.0,Rural,Y
+LP001353,Male,No,0,Graduate,Yes,7086,1506,265.0,360.0,1.0,Rural,Y
+LP001354,Female,Yes,1,Graduate,Yes,7141,0,188.0,360.0,1.0,Semiurban,Y
+LP001355,Female,Yes,0,Graduate,Yes,4473,0,122.0,300.0,0.0,Urban,N
+LP001356,Male,No,1,Graduate,No,2390,58,,240.0,1.0,Semiurban,Y
+LP001357,Male,Yes,0,Graduate,Yes,6096,0,146.0,360.0,1.0,Rural,Y
+LP001358,Female,No,3+,Graduate,Yes,6519,0,200.0,360.0,1.0,Semiurban,Y
+LP001359,Male,No,3+,Not Graduate,No,2143,0,50.0,360.0,1.0,Urban,Y
+LP001360,Female,Yes,3+,Graduate,No,7277,7,200.0,360.0,1.0,Urban,Y
+LP001361,Female,Yes,3+,Not Graduate,No,3400,683,73.0,360.0,1.0,Semiurban,Y
+LP001362,Female,Yes,0,Graduate,Yes,4696,2571,226.0,360.0,1.0,Urban,Y
+LP001363,Male,Yes,1,Graduate,No,4279,1923,98.0,360.0,1.0,Urban,Y
+LP001364,Male,No,0,Not Graduate,Yes,5009,0,140.0,240.0,1.0,Semiurban,Y
+LP001365,Female,Yes,0,Not Graduate,No,2634,3753,210.0,180.0,1.0,Rural,Y
+LP001366,Female,No,2,Not Graduate,No,1805,3294,166.0,120.0,1.0,Urban,Y
+LP001367,Female,Yes,0,Graduate,No,8883,0,278.0,360.0,1.0,Rural,Y
+LP001368,Female,No,0,Graduate,No,4406,0,69.0,360.0,0.0,Urban,N
+LP001369,Male,Yes,0,Graduate,No,7154,2195,245.0,,1.0,Semiurban,Y
+LP001370,Male,Yes,0,Not Graduate,No,4056,0,128.0,360.0,1.0,Semiurban,Y
+LP001371,Female,Yes,2,Not Graduate,No,2594,2629,85.0,360.0,0.0,Urban,N
+LP001372,Female,Yes,1,Graduate,No,5688,4251,268.0,360.0,1.0,Semiurban,Y
+LP001373,Female,Yes,,Graduate,No,6508,3006,213.0,120.0,1.0,Semiurban,Y
+LP001374,Female,No,0,Graduate,No,5176,0,127.0,300.0,0.0,Urban,N
+LP001375,Female,No,0,Graduate,Yes,5024,1851,154.0,300.0,1.0,Rural,Y
+LP001376,Female,,0,Not Graduate,No,4091,1868,207.0,360.0,1.0,Urban,Y
+LP001377,Female,Yes,0,Not Graduate,No,3934,5613,253.0,360.0,1.0,Rural,Y
+LP001378,Male,Yes,0,Graduate,Yes,7742,0,178.0,360.0,1.0,Semiurban,Y
+LP001379,Male,Yes,0,Graduate,Yes,5347,4301,235.0,360.0,0.0,Urban,N
+LP001380,Male,No,3+,Not Graduate,No,2887,0,77.0,480.0,1.0,Urban,Y
+LP001381,Male,No,0,Graduate,Yes,3983,0,88.0,360.0,0.0,Urban,N
+LP001382,Female,No,1,Not Graduate,Yes,2972,2527,163.0,180.0,1.0,Urban,Y
+LP001383,,No,3+,Not Graduate,Yes,6014,2990,170.0,480.0,0.0,Semiurban,N
+LP001384,Male,No,0,Graduate,No,5561,3744,290.0,360.0,1.0,Semiurban,Y
+LP001385,Female,Yes,2,Not Graduate,No,1500,2853,140.0,360.0,0.0,Rural,N
+LP001386,Male,Yes,2,Not Graduate,No,4656,282,75.0,360.0,0.0,Urban,N
+LP001387,Female,Yes,1,Graduate,No,8287,0,160.0,360.0,1.0,Urban,Y
+LP001388,Male,No,2,Graduate,Yes,6676,1877,163.0,300.0,1.0,Urban,Y
+LP001389,Male,Yes,3+,Not Graduate,Yes,4449,5906,267.0,120.0,1.0,Rural,Y
+LP001390,Female,,0,Not Graduate,No,3772,0,100.0,180.0,1.0,Rural,Y
+LP001391,,No,3+,Graduate,No,6496,1810,240.0,360.0,1.0,Semiurban,Y
+LP001392,Male,No,0,Not Graduate,Yes,2225,3745,117.0,360.0,1.0,Semiurban,Y
+LP001393,Female,Yes,0,Not Graduate,No,2215,2607,99.0,240.0,1.0,Urban,Y
+LP001394,Male,No,2,Not Graduate,No,2783,0,86.0,360.0,1.0,Rural,Y
+LP001395,Female,Yes,3+,Not Graduate,,4218,0,110.0,,0.0,Rural,N
+LP001396,Male,,0,Graduate,No,6667,4056,216.0,360.0,1.0,Semiurban,Y
+LP001397,Male,No,0,Graduate,Yes,4979,2095,146.0,360.0,1.0,Semiurban,Y
+LP001398,Male,No,1,Not Graduate,Yes,2031,1833,,480.0,1.0,Rural,Y
+LP001399,Male,Yes,0,Graduate,No,6754,0,140.0,300.0,1.0,Semiurban,Y
+LP001400,Female,No,0,Graduate,Yes,7513,0,147.0,300.0,1.0,Semiurban,Y
+LP001401,Male,No,0,Graduate,No,4155,3804,123.0,360.0,1.0,Urban,Y
+LP001402,Male,No,0,Graduate,No,8711,0,152.0,360.0,1.0,Urban,Y
+LP001403,Female,No,0,Not Graduate,,4120,0,139.0,360.0,1.0,Semiurban,Y
+LP001404,Female,No,3+,Not Graduate,Yes,6315,1339,182.0,360.0,1.0,Rural,Y
+LP001405,Male,No,0,Graduate,No,3510,0,86.0,120.0,1.0,Rural,Y
+LP001406,Male,No,0,Not Graduate,No,5744,0,168.0,360.0,0.0,Rural,N
+LP001407,Male,No,0,Not Graduate,No,4481,0,73.0,,1.0,Urban,Y
+LP001408,Female,No,0,Graduate,,5888,0,151.0,240.0,0.0,Urban,N
+LP001409,Female,Yes,0,Graduate,Yes,6559,0,143.0,360.0,,Rural,Y
+LP001410,Male,No,0,Graduate,Yes,3749,0,85.0,360.0,0.0,Urban,N
+LP001411,Female,Yes,0,Graduate,No,10891,2693,324.0,360.0,1.0,Urban,Y
+LP001412,Male,Yes,0,Not Graduate,No,3664,0,108.0,360.0,1.0,Semiurban,Y
+LP001413,Female,Yes,0,Graduate,Yes,7451,3221,210.0,360.0,1.0,Urban,Y
+LP001414,Male,No,2,Graduate,Yes,6447,1314,223.0,360.0,1.0,Urban,Y
+LP001415,Male,No,0,Not Graduate,,4207,0,117.0,360.0,0.0,Urban,N
+LP001416,Female,No,2,Graduate,No,9764,0,172.0,360.0,1.0,Rural,Y
+LP001417,Female,Yes,1,Not Graduate,No,5518,4889,213.0,360.0,1.0,Semiurban,Y
+LP001418,Female,No,2,Not Graduate,No,2733,0,75.0,360.0,1.0,Urban,Y
+LP001419,Female,Yes,0,Graduate,No,4020,0,115.0,360.0,1.0,Urban,Y
+LP001420,Female,Yes,0,Graduate,Yes,5748,2583,146.0,360.0,1.0,Urban,Y
+LP001421,Male,No,1,Not Graduate,Yes,5141,0,139.0,180.0,1.0,Urban,Y
+LP001422,Male,No,2,Graduate,No,2615,4794,250.0,360.0,1.0,Rural,Y
+LP001423,Female,Yes,2,Not Graduate,Yes,3262,1859,175.0,180.0,0.0,Semiurban,N
+LP001424,Male,Yes,1,Graduate,No,3975,17,121.0,360.0,1.0,Semiurban,Y
+LP001425,Male,Yes,2,Not Graduate,No,4734,2609,188.0,360.0,1.0,Rural,Y
+LP001426,Female,No,0,Not Graduate,No,1565,557,55.0,300.0,1.0,Semiurban,Y
+LP001427,Female,No,3+,Graduate,Yes,5328,5003,278.0,360.0,1.0,Rural,Y
+LP001428,Female,Yes,2,Not Graduate,Yes,3110,0,75.0,240.0,1.0,Rural,Y
+LP001429,Male,No,2,Graduate,,2993,2131,99.0,180.0,1.0,Rural,Y
+LP001430,Male,No,0,Not Graduate,Yes,3090,0,103.0,360.0,1.0,Rural,Y
+LP001431,Male,Yes,1,Not Graduate,Yes,3418,0,54.0,360.0,1.0,Urban,Y
+LP001432,Male,,1,Not Graduate,No,3153,3544,177.0,180.0,1.0,Rural,Y
+LP001433,,No,0,Graduate,No,9697,0,222.0,360.0,1.0,Semiurban,Y
+LP001434,Male,No,0,Graduate,Yes,8253,0,167.0,360.0,1.0,Semiurban,Y
+LP001435,Female,No,0,Graduate,No,5462,0,153.0,360.0,1.0,Urban,Y
+LP001436,Female,Yes,0,Graduate,Yes,3786,6360,183.0,360.0,1.0,Urban,Y
+LP001437,,No,0,Graduate,No,6118,0,94.0,300.0,1.0,Semiurban,Y
+LP001438,Female,No,1,Graduate,Yes,6027,0,199.0,360.0,,Rural,Y
+LP001439,Female,Yes,,Graduate,Yes,5951,0,121.0,360.0,1.0,Semiurban,Y
+LP001440,Female,No,0,Not Graduate,Yes,3797,2283,150.0,360.0,1.0,Urban,Y
+LP001441,Female,Yes,0,Not Graduate,No,2639,0,78.0,120.0,1.0,Semiurban,Y
+LP001442,Male,No,2,Not Graduate,No,2679,2450,160.0,120.0,1.0,Semiurban,Y
+LP001443,Female,No,1,Graduate,No,4913,1430,181.0,360.0,1.0,Semiurban,Y
+LP001444,Male,No,3+,Not Graduate,No,3659,2117,110.0,240.0,1.0,Semiurban,Y
+LP001445,Male,No,1,Graduate,No,9007,0,310.0,240.0,1.0,Semiurban,Y
+LP001446,Male,Yes,0,Graduate,Yes,8183,4369,409.0,,1.0,Rural,Y
+LP001447,Female,Yes,2,Graduate,Yes,1853,0,56.0,360.0,1.0,Rural,Y
+LP001448,Male,Yes,1,Not Graduate,Yes,2985,1942,120.0,360.0,1.0,Semiurban,Y
+LP001449,Male,No,0,Graduate,Yes,3184,0,50.0,360.0,1.0,Urban,Y
+LP001450,Male,Yes,2,Graduate,Yes,4444,834,183.0,360.0,1.0,Rural,Y
+LP001451,Male,No,0,Graduate,No,9504,3903,306.0,480.0,1.0,Semiurban,Y
+LP001452,Male,Yes,0,Graduate,Yes,8543,3582,277.0,360.0,1.0,Semiurban,Y
+LP001453,Male,Yes,0,Not Graduate,No,1806,1713,72.0,240.0,1.0,Rural,Y
+LP001454,Male,No,2,Not Graduate,Yes,4234,666,84.0,360.0,1.0,Semiurban,Y
+LP001455,Female,No,0,Not Graduate,Yes,4569,2139,112.0,360.0,1.0,Semiurban,Y
+LP001456,Male,Yes,0,Not Graduate,No,2937,0,85.0,360.0,1.0,Semiurban,Y
+LP001457,Female,Yes,2,Not Graduate,Yes,4566,0,81.0,360.0,1.0,Urban,Y
+LP001458,Female,No,1,Graduate,Yes,6888,1958,133.0,360.0,1.0,Urban,Y
+LP001459,Male,No,0,Not Graduate,No,5238,0,86.0,360.0,1.0,Urban,Y
+LP001460,Male,Yes,0,Graduate,No,3837,0,123.0,360.0,0.0,Semiurban,N
+LP001461,Male,Yes,0,Graduate,Yes,7231,3389,289.0,360.0,1.0,Semiurban,Y
+LP001462,Female,No,3+,Graduate,No,5380,0,177.0,360.0,1.0,Rural,Y
+LP001463,Female,Yes,0,Not Graduate,No,3989,623,117.0,360.0,0.0,Semiurban,N
+LP001464,Male,No,2,Not Graduate,No,4886,2222,151.0,360.0,1.0,Semiurban,Y
+LP001465,Female,No,0,Graduate,Yes,4954,4073,312.0,120.0,1.0,Urban,Y
+LP001466,Male,No,0,Not Graduate,No,2443,387,78.0,120.0,1.0,Urban,Y
+LP001467,Male,No,0,Not Graduate,Yes,1500,0,50.0,360.0,1.0,Semiurban,Y
+LP001468,Male,Yes,0,Not Graduate,No,4409,579,154.0,360.0,0.0,Rural,N
+LP001469,Female,No,2,Not Graduate,,6132,0,128.0,360.0,1.0,Rural,Y
+LP001470,Female,No,,Graduate,No,9392,2816,265.0,360.0,1.0,Semiurban,Y
+LP001471,Female,Yes,1,Not Graduate,No,3354,1682,102.0,180.0,1.0,Urban,Y
+LP001472,Female,Yes,0,Graduate,Yes,6798,0,107.0,300.0,1.0,Urban,Y
+LP001473,Female,Yes,0,Not Graduate,No,3443,4154,135.0,360.0,1.0,Semiurban,Y
+LP001474,Male,No,0,Graduate,Yes,6228,0,98.0,360.0,1.0,Urban,Y
+LP001475,Male,No,0,Not Graduate,Yes,3725,0,70.0,300.0,1.0,Rural,Y
+LP001476,Female,Yes,0,Graduate,Yes,5272,2414,201.0,240.0,1.0,Semiurban,Y
+LP001477,Male,No,1,Graduate,Yes,6615,0,217.0,360.0,1.0,Urban,Y
+LP001478,Male,Yes,0,Graduate,No,2579,0,75.0,360.0,1.0,Semiurban,Y
+LP001479,Female,No,0,Graduate,Yes,3303,3614,208.0,360.0,1.0,Urban,Y
+LP001480,Male,No,0,Not Graduate,No,3756,0,73.0,360.0,0.0,Semiurban,N
+LP001481,Male,No,2,Not Graduate,No,3224,0,52.0,240.0,1.0,Rural,Y
+LP001482,Female,Yes,0,Not Graduate,,3527,0,98.0,360.0,1.0,Semiurban,Y
+LP001483,Male,Yes,0,Not Graduate,No,4021,0,77.0,360.0,1.0,Rural,Y
+LP001484,Female,Yes,0,Graduate,No,4920,0,132.0,360.0,1.0,Urban,Y
+LP001485,Female,Yes,1,Not Graduate,No,2332,0,65.0,180.0,1.0,Urban,Y
+LP001486,Male,Yes,1,Not Graduate,No,3793,0,100.0,240.0,1.0,Semiurban,Y
+LP001487,Female,No,2,Not Graduate,Yes,2032,3112,140.0,360.0,1.0,Urban,Y
+LP001488,Male,Yes,2,Not Graduate,Yes,1500,4043,179.0,300.0,1.0,Semiurban,Y
+LP001489,Female,No,0,Graduate,,6945,0,130.0,360.0,1.0,Rural,Y
+LP001490,Male,Yes,0,Graduate,Yes,6512,3974,259.0,360.0,1.0,Urban,Y
+LP001491,Female,No,1,Not Graduate,No,5998,4021,240.0,360.0,1.0,Urban,Y
+LP001492,Female,Yes,2,Not Graduate,No,1500,580,55.0,120.0,1.0,Urban,Y
+LP001493,Male,No,3+,Graduate,Yes,4750,2539,186.0,360.0,1.0,Rural,Y
+LP001494,Male,Yes,0,Graduate,No,7035,1411,279.0,360.0,1.0,Urban,Y
+LP001495,Female,No,0,Not Graduate,No,3780,0,109.0,360.0,1.0,Rural,Y
+LP001496,Male,No,1,Graduate,No,4489,1582,166.0,300.0,1.0,Urban,Y
+LP001497,Female,No,0,Not Graduate,No,1500,1115,50.0,240.0,1.0,Urban,Y
+LP001498,Female,No,2,Not Graduate,Yes,1500,0,50.0,360.0,1.0,Rural,Y
+LP001499,Male,No,2,Not Graduate,No,2036,0,50.0,360.0,1.0,Urban,Y
+LP001500,Male,No,2,Graduate,Yes,8107,0,,360.0,1.0,Semiurban,Y
+LP001501,Male,No,1,Not Graduate,No,2075,0,53.0,360.0,1.0,Rural,Y
+LP001502,Female,Yes,,Not Graduate,No,7448,3239,299.0,300.0,1.0,Rural,Y
+LP001503,Female,No,2,Graduate,Yes,6369,1212,216.0,480.0,1.0,Rural,Y
+LP001504,Male,Yes,0,Graduate,No,7400,0,218.0,300.0,0.0,Urban,N
+LP001505,Male,Yes,2,Graduate,Yes,4848,2683,132.0,360.0,1.0,Semiurban,Y
+LP001506,Male,Yes,0,Not Graduate,Yes,7340,2355,324.0,300.0,1.0,Rural,Y
+LP001507,Female,No,0,Graduate,No,8298,1445,220.0,360.0,1.0,Urban,Y
+LP001508,Male,,0,Graduate,No,5930,0,147.0,240.0,0.0,Rural,N
+LP001509,Female,No,0,Graduate,Yes,9541,1559,222.0,360.0,1.0,Rural,Y
+LP001510,Male,No,0,Not Graduate,No,6218,3561,247.0,480.0,1.0,Rural,Y
+LP001511,Male,Yes,0,Not Graduate,Yes,2656,3448,205.0,360.0,1.0,Semiurban,Y
+LP001512,Male,No,0,Not Graduate,Yes,4958,3432,253.0,300.0,1.0,Urban,Y
+LP001513,Female,Yes,0,Not Graduate,Yes,1500,1409,64.0,180.0,1.0,Semiurban,Y
+LP001514,Male,Yes,0,Graduate,No,5504,0,169.0,360.0,1.0,Rural,Y
+LP001515,Female,Yes,0,Graduate,No,5851,3431,,240.0,1.0,Semiurban,Y
+LP001516,Male,Yes,3+,Graduate,Yes,6355,0,,480.0,1.0,Semiurban,Y
+LP001517,Male,Yes,3+,Graduate,No,3329,3070,202.0,180.0,1.0,Urban,Y
+LP001518,Male,Yes,2,Not Graduate,No,4415,3339,268.0,360.0,1.0,Rural,Y
+LP001519,Male,No,2,Graduate,Yes,8161,3750,,240.0,1.0,Urban,Y
+LP001520,Female,,0,Graduate,Yes,6918,0,221.0,360.0,1.0,Urban,Y
+LP001521,Male,Yes,2,Not Graduate,No,3394,8,104.0,360.0,0.0,Urban,N
+LP001522,Female,No,0,Graduate,Yes,6859,2811,283.0,360.0,1.0,Urban,Y
+LP001523,Female,No,0,Graduate,Yes,6543,0,167.0,180.0,1.0,Rural,Y
+LP001524,Male,No,2,Graduate,No,3446,0,59.0,240.0,1.0,Rural,Y
+LP001525,Male,Yes,1,Not Graduate,Yes,1878,0,50.0,360.0,0.0,Rural,N
+LP001526,Male,Yes,2,Not Graduate,Yes,5079,0,100.0,360.0,1.0,Semiurban,Y
+LP001527,Female,Yes,2,Not Graduate,Yes,3440,0,102.0,360.0,1.0,Rural,Y
+LP001528,Female,Yes,3+,Graduate,Yes,7363,2542,238.0,360.0,1.0,Urban,Y
+LP001529,Female,No,0,Graduate,Yes,6059,3907,161.0,240.0,1.0,Rural,Y
+LP001530,Female,Yes,3+,Graduate,Yes,4967,2644,198.0,,1.0,Rural,Y
+LP001531,Male,No,2,Not Graduate,Yes,2806,1848,138.0,300.0,1.0,Rural,Y
+LP001532,,Yes,0,Graduate,Yes,5381,2833,243.0,360.0,1.0,Rural,Y
+LP001533,Male,No,0,Graduate,Yes,5042,4383,218.0,300.0,1.0,Rural,Y
+LP001534,Male,Yes,0,Not Graduate,,2158,2219,140.0,360.0,1.0,Urban,Y
+LP001535,Male,No,0,Not Graduate,No,2840,4670,112.0,360.0,1.0,Rural,Y
+LP001536,Male,No,0,Not Graduate,Yes,3794,4047,130.0,360.0,1.0,Semiurban,Y
+LP001537,Female,Yes,0,Not Graduate,No,1500,2900,98.0,240.0,1.0,Semiurban,Y
+LP001538,Male,Yes,3+,Graduate,Yes,7779,2623,309.0,360.0,1.0,Semiurban,Y
+LP001539,,No,0,Not Graduate,No,5098,0,82.0,360.0,1.0,Rural,Y
+LP001540,Female,No,0,Not Graduate,Yes,2724,0,89.0,180.0,1.0,Rural,Y
+LP001541,Male,Yes,0,Graduate,Yes,8818,0,286.0,360.0,1.0,Semiurban,Y
+LP001542,Male,No,0,Not Graduate,Yes,6948,0,112.0,360.0,1.0,Urban,Y
+LP001543,Female,No,1,Not Graduate,No,2955,1831,138.0,,1.0,Rural,Y
+LP001544,Female,Yes,2,Graduate,No,8906,0,184.0,360.0,1.0,Urban,Y
+LP001545,Male,Yes,2,Not Graduate,Yes,5869,1715,241.0,360.0,1.0,Semiurban,Y
+LP001546,Male,Yes,3+,Graduate,No,5159,0,96.0,360.0,1.0,Urban,Y
+LP001547,Male,No,0,Graduate,No,5436,0,84.0,480.0,1.0,Urban,Y
+LP001548,Male,Yes,3+,Not Graduate,No,1500,0,50.0,480.0,1.0,Semiurban,Y
+LP001549,Female,No,1,Not Graduate,Yes,2122,0,55.0,360.0,1.0,Rural,Y
+LP001550,Female,Yes,0,Graduate,Yes,3991,1348,161.0,240.0,1.0,Urban,Y
+LP001551,Male,No,0,Not Graduate,Yes,3447,2851,139.0,240.0,1.0,Rural,Y
+LP001552,Female,No,0,Not Graduate,Yes,5825,0,190.0,360.0,1.0,Rural,Y
+LP001553,Female,No,0,Graduate,Yes,4003,0,98.0,360.0,0.0,Rural,N
+LP001554,Female,Yes,0,Not Graduate,No,4976,0,120.0,360.0,0.0,Urban,N
+LP001555,Female,No,0,Not Graduate,No,3179,0,94.0,300.0,0.0,Urban,N
+LP001556,Female,Yes,1,Not Graduate,No,3425,0,113.0,360.0,0.0,Urban,N
+LP001557,Male,No,1,Not Graduate,No,4512,815,130.0,360.0,1.0,Urban,Y
+LP001558,Male,No,0,Graduate,Yes,6764,0,,,1.0,Urban,Y
+LP001559,Female,Yes,0,Graduate,Yes,6332,3238,178.0,,1.0,Urban,Y
+LP001560,Female,No,1,Not Graduate,Yes,3933,6182,222.0,240.0,1.0,Urban,Y
+LP001561,Female,No,,Graduate,Yes,4724,0,118.0,360.0,1.0,Semiurban,Y
+LP001562,Male,No,0,Graduate,Yes,4938,1565,217.0,360.0,1.0,Rural,Y
+LP001563,Female,No,0,Not Graduate,Yes,2666,1543,73.0,240.0,0.0,Semiurban,N
+LP001564,Male,Yes,0,Graduate,No,8378,4630,399.0,180.0,1.0,Rural,Y
+LP001565,Male,Yes,2,Graduate,No,4858,0,97.0,180.0,,Semiurban,N
+LP001566,Male,Yes,1,Graduate,Yes,4335,3207,117.0,240.0,1.0,Semiurban,Y
+LP001567,Female,No,0,Graduate,Yes,4895,0,130.0,120.0,1.0,Urban,Y
+LP001568,Male,Yes,3+,Graduate,Yes,7265,2804,322.0,360.0,1.0,Semiurban,Y
+LP001569,Male,Yes,2,Not Graduate,No,1500,0,50.0,240.0,0.0,Rural,N
+LP001570,Male,No,2,Not Graduate,Yes,5821,0,144.0,360.0,1.0,Rural,Y
+LP001571,Female,Yes,1,Not Graduate,No,6193,0,101.0,360.0,1.0,Rural,Y
+LP001572,Male,No,1,Not Graduate,No,2580,1918,128.0,240.0,,Rural,Y
+LP001573,Male,Yes,0,Graduate,No,6571,0,209.0,360.0,1.0,Urban,Y
+LP001574,Female,No,2,Not Graduate,No,4001,0,108.0,360.0,1.0,Rural,Y
+LP001575,Female,Yes,0,Not Graduate,No,4487,0,151.0,120.0,0.0,Semiurban,N
+LP001576,Male,Yes,0,Not Graduate,Yes,6515,0,178.0,360.0,1.0,Semiurban,Y
+LP001577,Female,Yes,0,Not Graduate,No,3234,1302,117.0,360.0,1.0,Semiurban,Y
+LP001578,Male,No,3+,Graduate,No,3241,0,103.0,360.0,0.0,Urban,N
+LP001579,Female,Yes,0,Graduate,No,4538,2450,172.0,240.0,1.0,Semiurban,Y
+LP001580,Female,No,1,Graduate,Yes,9589,0,238.0,480.0,1.0,Semiurban,Y
+LP001581,Female,No,0,Graduate,Yes,4964,2835,,360.0,1.0,Urban,Y
+LP001582,Female,Yes,0,Not Graduate,No,3475,0,98.0,300.0,1.0,Semiurban,Y
+LP001583,Male,No,0,Graduate,Yes,8376,6290,230.0,360.0,1.0,Rural,Y
+LP001584,Female,Yes,1,Graduate,No,4938,0,112.0,360.0,0.0,Rural,N
+LP001585,Female,No,0,Not Graduate,Yes,2765,4066,152.0,360.0,1.0,Rural,Y
+LP001586,Male,Yes,0,Graduate,No,7363,5270,291.0,300.0,1.0,Semiurban,Y
+LP001587,Male,No,0,Not Graduate,No,4375,0,135.0,360.0,1.0,Rural,Y
+LP001588,Female,Yes,0,Not Graduate,No,2961,3385,164.0,360.0,1.0,Semiurban,Y
+LP001589,Female,Yes,1,Not Graduate,No,5163,3730,228.0,360.0,1.0,Rural,Y
+LP001590,,Yes,0,Graduate,Yes,7014,0,201.0,360.0,1.0,Rural,Y
+LP001591,Male,Yes,2,Not Graduate,No,5100,4253,188.0,360.0,1.0,Rural,Y
+LP001592,Male,Yes,2,Not Graduate,No,5573,0,194.0,360.0,0.0,Urban,N
+LP001593,Male,No,2,Not Graduate,Yes,4473,2249,106.0,360.0,1.0,Urban,Y
+LP001594,Female,Yes,3+,Not Graduate,No,3720,4309,262.0,360.0,1.0,Semiurban,Y
+LP001595,Male,No,0,Graduate,Yes,4366,3053,226.0,360.0,1.0,Semiurban,Y
+LP001596,Male,No,0,Graduate,Yes,5213,0,106.0,360.0,0.0,Semiurban,N
+LP001597,Male,No,0,Not Graduate,Yes,3543,4417,259.0,480.0,1.0,Rural,Y
+LP001598,Female,,1,Graduate,Yes,6382,2569,275.0,300.0,1.0,Semiurban,Y
+LP001599,Female,Yes,0,Graduate,No,3280,0,108.0,360.0,1.0,Rural,Y
+LP001600,Male,No,0,Graduate,No,7492,3468,357.0,360.0,1.0,Rural,Y
+LP001601,Male,No,0,Not Graduate,No,6744,2038,285.0,360.0,1.0,Urban,Y
+LP001602,Female,No,1,Not Graduate,No,3828,2874,202.0,360.0,1.0,Urban,Y
+LP001603,Male,Yes,,Not Graduate,No,5866,2357,141.0,300.0,1.0,Semiurban,Y
+LP001604,Male,No,2,Not Graduate,No,3918,0,116.0,300.0,1.0,Semiurban,Y
+LP001605,Female,Yes,0,Not Graduate,Yes,4411,0,99.0,360.0,0.0,Semiurban,N
+LP001606,Male,Yes,3+,Graduate,No,6373,1830,,360.0,1.0,Rural,Y
+LP001607,Female,Yes,3+,Graduate,Yes,6388,4110,248.0,480.0,1.0,Rural,Y
+LP001608,Male,Yes,0,Not Graduate,No,1960,2699,105.0,360.0,1.0,Urban,Y
+LP001609,Female,Yes,0,Not Graduate,Yes,2449,0,84.0,300.0,1.0,Rural,Y
+LP001610,Female,Yes,0,Graduate,No,8390,215,197.0,300.0,1.0,Rural,Y
+LP001611,Female,Yes,0,Graduate,Yes,4882,0,96.0,480.0,1.0,Semiurban,Y
+LP001612,Male,Yes,0,Not Graduate,No,4065,4848,253.0,240.0,0.0,Semiurban,N
+LP001613,Female,No,3+,Graduate,Yes,5868,0,150.0,240.0,1.0,Urban,Y
+LP001614,Female,No,2,Not Graduate,No,2667,5321,161.0,360.0,1.0,Rural,Y
+LP001615,Male,No,2,Not Graduate,Yes,1500,0,50.0,360.0,0.0,Rural,N
+LP001616,Male,Yes,0,Not Graduate,Yes,4160,1746,140.0,480.0,0.0,Rural,N
+LP001617,Female,No,,Graduate,Yes,3957,0,75.0,300.0,1.0,Urban,Y
+LP001618,Male,Yes,0,Graduate,No,7416,2865,204.0,360.0,1.0,Urban,Y
+LP001619,Male,No,0,Graduate,No,4871,0,80.0,360.0,1.0,Semiurban,Y
+LP001620,Female,Yes,0,Graduate,No,3439,0,101.0,360.0,0.0,Semiurban,N
+LP001621,Female,No,2,Graduate,No,7744,0,155.0,300.0,,Rural,Y
+LP001622,Female,No,1,Graduate,Yes,7300,0,226.0,360.0,1.0,Rural,Y
+LP001623,Female,Yes,,Graduate,No,5801,0,132.0,300.0,1.0,Semiurban,Y
+LP001624,Female,Yes,0,Not Graduate,Yes,6269,0,136.0,360.0,1.0,Urban,Y
+LP001625,Female,Yes,0,Not Graduate,Yes,1894,211,51.0,240.0,1.0,Urban,Y
+LP001626,Male,No,0,Graduate,Yes,4616,2431,178.0,360.0,1.0,Rural,Y
+LP001627,Female,No,0,Graduate,Yes,6486,0,183.0,240.0,1.0,Urban,Y
+LP001628,Female,No,0,Not Graduate,No,3138,3028,125.0,480.0,1.0,Urban,Y
+LP001629,Female,Yes,0,Graduate,Yes,3496,0,53.0,360.0,1.0,Rural,Y
+LP001630,Female,No,1,Not Graduate,No,5665,2376,134.0,240.0,1.0,Urban,Y
+LP001631,Male,Yes,0,Graduate,Yes,8234,0,226.0,360.0,1.0,Urban,Y
+LP001632,Female,Yes,0,Graduate,No,6685,3185,241.0,360.0,1.0,Semiurban,Y
+LP001633,Female,Yes,0,Graduate,No,7139,3171,329.0,360.0,1.0,Semiurban,Y
+LP001634,Male,No,0,Not Graduate,Yes,4464,4493,228.0,360.0,1.0,Rural,Y
+LP001635,Female,No,0,Not Graduate,No,3794,3563,113.0,300.0,1.0,Urban,Y
+LP001636,Male,No,3+,Not Graduate,Yes,3365,4660,236.0,360.0,1.0,Rural,Y
+LP001637,Female,No,2,Graduate,Yes,4647,0,139.0,360.0,0.0,Urban,N
+LP001638,Female,Yes,2,Not Graduate,No,6201,0,162.0,480.0,1.0,Rural,Y
+LP001639,Male,Yes,2,Graduate,Yes,5919,0,102.0,300.0,0.0,Semiurban,N
+LP001640,Female,No,2,Not Graduate,Yes,1500,2692,136.0,360.0,1.0,Urban,Y
+LP001641,Female,No,3+,Graduate,Yes,4637,3760,228.0,360.0,1.0,Urban,Y
+LP001642,Male,Yes,1,Graduate,No,4694,0,97.0,360.0,1.0,Semiurban,Y
+LP001643,Male,No,0,Graduate,Yes,5107,0,121.0,360.0,0.0,Urban,N
+LP001644,Female,No,0,Graduate,No,5095,0,153.0,360.0,,Semiurban,N
+LP001645,Female,Yes,0,Not Graduate,No,1500,124,53.0,480.0,1.0,Semiurban,Y
+LP001646,Male,No,,Graduate,Yes,7520,0,160.0,480.0,,Urban,Y
+LP001647,Male,Yes,3+,Graduate,No,7571,0,247.0,360.0,,Rural,Y
+LP001648,Female,Yes,2,Graduate,No,6850,0,130.0,360.0,1.0,Semiurban,Y
+LP001649,Female,Yes,3+,Graduate,Yes,4066,2428,148.0,,1.0,Urban,Y
+LP001650,Male,Yes,0,Not Graduate,No,3494,762,77.0,120.0,1.0,Semiurban,Y
+LP001651,Female,No,3+,Graduate,Yes,9006,3816,258.0,,1.0,Urban,Y
+LP001652,Female,Yes,0,Graduate,Yes,5558,0,114.0,360.0,1.0,Semiurban,Y
+LP001653,Female,Yes,,Graduate,No,6053,0,108.0,360.0,0.0,Rural,N
+LP001654,Female,Yes,0,Not Graduate,No,3812,0,96.0,360.0,1.0,Rural,Y
+LP001655,Female,No,2,Not Graduate,Yes,3129,0,54.0,360.0,1.0,Urban,Y
+LP001656,Male,Yes,0,Graduate,Yes,4636,997,126.0,480.0,1.0,Semiurban,Y
+LP001657,Female,No,0,Graduate,Yes,5437,0,189.0,360.0,0.0,Rural,N
+LP001658,Female,Yes,3+,Not Graduate,No,6196,0,194.0,360.0,1.0,Urban,Y
+LP001659,Male,No,0,Not Graduate,No,4461,1643,186.0,360.0,1.0,Semiurban,Y
+LP001660,Male,No,2,Not Graduate,Yes,4358,4599,192.0,360.0,1.0,Semiurban,Y
+LP001661,Female,No,0,Not Graduate,No,4886,2589,241.0,360.0,1.0,Semiurban,Y
+LP001662,Female,Yes,1,Graduate,Yes,4706,3547,213.0,360.0,1.0,Semiurban,Y
+LP001663,Male,Yes,1,Graduate,Yes,6786,0,129.0,360.0,1.0,Semiurban,Y
+LP001664,Female,No,1,Not Graduate,Yes,4842,0,90.0,120.0,1.0,Semiurban,Y
+LP001665,Male,Yes,0,Not Graduate,Yes,4452,0,135.0,240.0,1.0,Rural,Y
+LP001666,Female,Yes,0,Graduate,No,8099,0,173.0,360.0,1.0,Rural,Y
+LP001667,Male,Yes,0,Graduate,No,4929,4476,235.0,480.0,1.0,Rural,Y
+LP001668,Female,Yes,0,Graduate,Yes,6395,0,219.0,360.0,1.0,Urban,Y
+LP001669,Male,No,1,Not Graduate,Yes,6612,1466,202.0,360.0,1.0,Urban,Y
+LP001670,Male,No,3+,Not Graduate,Yes,6103,0,148.0,,1.0,Rural,Y
+LP001671,Male,No,0,Not Graduate,No,3796,1522,169.0,300.0,0.0,Semiurban,N
+LP001672,Male,No,0,Graduate,Yes,5032,2019,246.0,360.0,1.0,Urban,Y
+LP001673,Female,No,,Not Graduate,No,4136,0,143.0,360.0,1.0,Rural,Y
+LP001674,Male,Yes,1,Graduate,Yes,7045,1639,202.0,360.0,1.0,Semiurban,Y
+LP001675,Male,Yes,0,Not Graduate,Yes,3463,0,108.0,360.0,1.0,Rural,Y
+LP001676,Male,Yes,0,Graduate,No,10284,0,307.0,360.0,1.0,Semiurban,Y
+LP001677,Male,No,2,Graduate,Yes,9455,3154,433.0,120.0,1.0,Rural,Y
+LP001678,Male,Yes,0,Not Graduate,Yes,3557,2680,164.0,360.0,1.0,Semiurban,Y
+LP001679,Male,Yes,1,Graduate,Yes,7227,0,190.0,300.0,1.0,Semiurban,Y
+LP001680,Male,No,1,Not Graduate,Yes,1965,2113,113.0,480.0,1.0,Urban,Y
+LP001681,Female,No,0,Not Graduate,No,1500,0,50.0,360.0,0.0,Urban,N
+LP001682,Female,No,0,Graduate,No,6798,0,179.0,120.0,1.0,Semiurban,Y
+LP001683,Male,Yes,0,Not Graduate,No,4470,0,122.0,120.0,1.0,Rural,Y
+LP001684,Female,No,0,Not Graduate,Yes,2775,4860,241.0,360.0,1.0,Semiurban,Y
+LP001685,Female,Yes,1,Graduate,,3548,303,128.0,360.0,0.0,Semiurban,N
+LP001686,Female,Yes,0,Not Graduate,Yes,3836,0,61.0,180.0,1.0,Rural,Y
+LP001687,Female,Yes,3+,Graduate,No,8094,0,250.0,360.0,1.0,Semiurban,Y
+LP001688,Male,No,0,Graduate,Yes,9367,0,252.0,180.0,1.0,Urban,Y
+LP001689,Female,,0,Not Graduate,Yes,2811,0,86.0,180.0,1.0,Rural,Y
+LP001690,Female,No,1,Graduate,Yes,8157,0,220.0,300.0,1.0,Urban,Y
+LP001691,Male,Yes,,Graduate,No,5922,0,204.0,360.0,1.0,Urban,Y
+LP001692,Female,No,1,Not Graduate,No,3241,3825,165.0,240.0,1.0,Rural,Y
+LP001693,Female,Yes,3+,Graduate,Yes,7304,0,140.0,360.0,1.0,Rural,Y
+LP001694,Female,Yes,2,Graduate,No,2847,0,63.0,360.0,0.0,Urban,N
+LP001695,Female,Yes,3+,Graduate,Yes,8953,0,173.0,300.0,1.0,Urban,Y
+LP001696,Male,Yes,0,Not Graduate,Yes,5570,0,159.0,360.0,1.0,Urban,Y
+LP001697,Female,Yes,0,Not Graduate,Yes,2561,3093,195.0,480.0,1.0,Rural,Y
+LP001698,Male,Yes,2,Graduate,No,6988,2891,211.0,360.0,1.0,Semiurban,Y
+LP001699,Male,No,2,Not Graduate,Yes,2674,0,82.0,360.0,1.0,Semiurban,Y
+LP001700,Male,Yes,2,Graduate,Yes,4656,2461,213.0,360.0,1.0,Semiurban,Y
+LP001701,Male,No,2,Not Graduate,No,5259,0,140.0,360.0,1.0,Semiurban,Y
+LP001702,Male,No,3+,Not Graduate,Yes,4315,0,141.0,360.0,0.0,Rural,N
+LP001703,Male,No,0,Not Graduate,Yes,2944,3657,160.0,360.0,1.0,Rural,Y
+LP001704,Female,No,0,Not Graduate,Yes,1500,0,50.0,360.0,1.0,Rural,Y
+LP001705,Male,No,3+,Graduate,Yes,8297,0,130.0,300.0,1.0,Urban,Y
+LP001706,Female,Yes,2,Graduate,No,2520,0,52.0,360.0,1.0,Rural,Y
+LP001707,Male,No,1,Graduate,No,5275,0,155.0,300.0,1.0,Urban,Y
+LP001708,Female,No,0,Graduate,No,3760,557,101.0,480.0,0.0,Rural,N
+LP001709,Male,No,0,Graduate,No,8321,1798,153.0,360.0,1.0,Rural,Y
+LP001710,Female,No,0,Graduate,Yes,6693,2429,164.0,480.0,1.0,Rural,Y
+LP001711,Female,No,0,Not Graduate,Yes,4215,2615,128.0,240.0,1.0,Semiurban,Y
+LP001712,Female,Yes,0,Graduate,Yes,3434,3994,201.0,120.0,1.0,Urban,Y
+LP001713,Male,No,1,Graduate,No,5012,0,127.0,240.0,1.0,Rural,Y
+LP001714,Male,No,0,Graduate,No,2886,1857,153.0,240.0,1.0,Urban,Y
+LP001715,Female,Yes,1,Not Graduate,Yes,5751,3775,273.0,300.0,1.0,Urban,Y
+LP001716,Female,Yes,0,Not Graduate,No,2977,0,50.0,180.0,1.0,Semiurban,Y
+LP001717,Female,No,1,Graduate,No,5301,0,174.0,360.0,1.0,Rural,Y
+LP001718,Male,No,1,Graduate,Yes,5356,5615,199.0,360.0,1.0,Semiurban,Y
+LP001719,Male,No,0,Graduate,No,6763,0,115.0,360.0,1.0,Rural,Y
+LP001720,Male,Yes,0,Graduate,No,6860,0,,360.0,0.0,Rural,N
+LP001721,Male,No,1,Not Graduate,No,5045,0,84.0,360.0,1.0,Semiurban,Y
+LP001722,Female,Yes,0,Graduate,Yes,6477,0,113.0,360.0,1.0,Urban,Y
+LP001723,Male,No,0,Graduate,Yes,5481,2205,197.0,360.0,1.0,Urban,Y
+LP001724,Male,No,1,Not Graduate,Yes,3392,2444,93.0,360.0,1.0,Urban,Y
+LP001725,Male,Yes,0,Not Graduate,Yes,4591,2577,155.0,240.0,1.0,Semiurban,Y
+LP001726,Male,Yes,0,Graduate,No,7465,0,205.0,360.0,1.0,Semiurban,Y
+LP001727,Male,Yes,0,Not Graduate,Yes,3378,0,94.0,120.0,1.0,Urban,Y
+LP001728,Female,No,0,Graduate,No,6157,0,166.0,480.0,1.0,Urban,Y
+LP001729,Male,No,3+,Not Graduate,No,1500,3874,185.0,360.0,0.0,Rural,N
+LP001730,Female,No,0,Graduate,No,6692,0,186.0,300.0,1.0,Semiurban,Y
+LP001731,Male,Yes,0,Not Graduate,Yes,4997,0,80.0,360.0,0.0,Rural,N
+LP001732,Male,Yes,3+,Not Graduate,No,6632,0,141.0,360.0,1.0,Urban,Y
+LP001733,Female,Yes,0,Not Graduate,No,3290,0,84.0,480.0,1.0,Semiurban,Y
+LP001734,Male,No,0,Graduate,No,8216,940,149.0,360.0,1.0,Urban,Y
+LP001735,Male,Yes,0,Graduate,Yes,7225,919,191.0,360.0,1.0,Urban,Y
+LP001736,Male,Yes,0,Not Graduate,Yes,2564,0,78.0,180.0,1.0,Rural,Y
+LP001737,Female,No,0,Not Graduate,Yes,6371,2213,264.0,120.0,1.0,Rural,Y
+LP001738,Female,Yes,1,Graduate,No,6434,0,135.0,300.0,1.0,Semiurban,Y
+LP001739,Male,No,0,Graduate,Yes,7740,0,193.0,360.0,1.0,Rural,Y
+LP001740,Female,No,0,Not Graduate,Yes,4243,0,66.0,480.0,1.0,Rural,Y
+LP001741,Female,No,2,Not Graduate,No,3725,3047,151.0,180.0,1.0,Rural,Y
+LP001742,Male,No,0,Not Graduate,Yes,7105,2413,265.0,300.0,1.0,Rural,Y
+LP001743,Male,Yes,0,Graduate,No,6402,0,171.0,480.0,1.0,Semiurban,Y
+LP001744,Male,No,0,Not Graduate,No,5075,4158,274.0,,1.0,Semiurban,Y
+LP001745,Female,Yes,0,Graduate,,8374,3458,178.0,240.0,0.0,Rural,N
+LP001746,,No,2,Graduate,Yes,3713,0,107.0,240.0,1.0,Urban,Y
+LP001747,Male,Yes,0,Graduate,Yes,9266,0,306.0,360.0,1.0,Semiurban,Y
+LP001748,Male,Yes,0,Not Graduate,Yes,1780,0,50.0,360.0,1.0,Rural,Y
+LP001749,Male,Yes,0,Graduate,Yes,6605,0,168.0,120.0,1.0,Semiurban,Y
+LP001750,Female,No,0,Not Graduate,No,2368,0,67.0,360.0,1.0,Rural,Y
+LP001751,Female,No,1,Not Graduate,No,3403,2993,96.0,360.0,,Rural,Y
+LP001752,Male,Yes,1,Not Graduate,Yes,3982,0,108.0,360.0,1.0,Rural,Y
+LP001753,Male,,0,Not Graduate,Yes,4132,4920,268.0,360.0,1.0,Urban,Y
+LP001754,Male,No,0,Not Graduate,Yes,4180,2133,131.0,240.0,1.0,Urban,Y
+LP001755,Male,Yes,0,Graduate,No,7928,4284,426.0,480.0,1.0,Rural,Y
+LP001756,Male,No,1,Graduate,Yes,3544,0,106.0,360.0,0.0,Urban,N
+LP001757,Male,Yes,3+,Not Graduate,No,4396,3551,,300.0,1.0,Rural,Y
+LP001758,Male,No,0,Not Graduate,Yes,3053,4563,230.0,360.0,1.0,Semiurban,Y
+LP001759,Female,No,2,Graduate,No,5699,0,,180.0,1.0,Semiurban,Y
+LP001760,Male,No,0,Not Graduate,No,3688,2240,89.0,180.0,0.0,Semiurban,N
+LP001761,Female,No,2,Graduate,Yes,6031,0,91.0,360.0,1.0,Rural,Y
+LP001762,Male,No,1,Graduate,No,3807,0,107.0,360.0,0.0,Semiurban,N
+LP001763,Male,No,3+,Not Graduate,Yes,1500,0,50.0,360.0,0.0,Rural,N
+LP001764,Male,Yes,3+,Graduate,No,9189,1229,218.0,,1.0,Urban,Y
+LP001765,Female,No,1,Not Graduate,,2012,0,51.0,300.0,1.0,Semiurban,Y
+LP001766,Female,Yes,0,Graduate,No,1693,0,50.0,240.0,1.0,Semiurban,Y
+LP001767,Male,Yes,2,Graduate,Yes,4722,0,151.0,240.0,1.0,Urban,Y
+LP001768,Male,Yes,0,Not Graduate,Yes,1515,4963,112.0,360.0,1.0,Rural,Y
+LP001769,Female,Yes,0,Graduate,No,8019,0,230.0,480.0,1.0,Semiurban,Y
+LP001770,Male,No,3+,Not Graduate,No,2467,5878,199.0,,1.0,Urban,Y
+LP001771,Male,Yes,1,Not Graduate,No,4972,2012,117.0,360.0,1.0,Rural,Y
+LP001772,Female,No,1,Graduate,No,1500,0,50.0,360.0,1.0,Urban,Y
+LP001773,Female,No,0,Graduate,Yes,10581,415,362.0,240.0,1.0,Semiurban,Y
+LP001774,Female,No,0,Graduate,Yes,2709,4033,112.0,300.0,0.0,Urban,N
+LP001775,Male,No,3+,Graduate,Yes,10879,0,369.0,360.0,1.0,Rural,Y
+LP001776,Female,No,0,Not Graduate,Yes,5576,3345,252.0,120.0,1.0,Urban,Y
+LP001777,Male,Yes,1,Graduate,No,7189,0,212.0,360.0,,Semiurban,Y
+LP001778,Male,No,0,Not Graduate,No,4780,3638,150.0,300.0,1.0,Semiurban,Y
+LP001779,Male,No,1,Graduate,No,6562,2656,196.0,360.0,1.0,Rural,Y
+LP001780,Male,Yes,1,Not Graduate,Yes,3406,0,57.0,480.0,0.0,Rural,N
+LP001781,Female,Yes,0,Graduate,No,4492,2078,201.0,240.0,1.0,Semiurban,Y
+LP001782,Female,Yes,0,Not Graduate,No,1500,2352,126.0,240.0,0.0,Rural,N
+LP001783,Female,No,1,Not Graduate,Yes,2017,844,83.0,360.0,1.0,Urban,Y
+LP001784,Male,No,2,Graduate,No,6359,4588,204.0,480.0,1.0,Rural,Y
+LP001785,Female,Yes,0,Graduate,No,7836,0,166.0,180.0,0.0,Urban,N
+LP001786,Male,Yes,2,Not Graduate,Yes,1500,1015,59.0,360.0,0.0,Semiurban,N
+LP001787,Male,No,0,Graduate,Yes,7881,1026,258.0,360.0,1.0,Urban,Y
+LP001788,,No,3+,Graduate,Yes,5550,0,176.0,360.0,1.0,Urban,Y
+LP001789,Female,Yes,0,Graduate,Yes,7100,0,175.0,300.0,1.0,Urban,Y
+LP001790,Male,No,3+,Graduate,No,4063,2658,214.0,180.0,1.0,Urban,Y
+LP001791,Female,Yes,0,Graduate,No,3331,0,56.0,360.0,1.0,Urban,Y
+LP001792,Female,,3+,Graduate,Yes,4797,2979,155.0,360.0,1.0,Rural,Y
+LP001793,Male,No,0,Not Graduate,No,1500,0,50.0,360.0,1.0,Rural,Y
+LP001794,Male,Yes,0,Graduate,No,6880,0,148.0,120.0,1.0,Semiurban,Y
+LP001795,Female,Yes,0,Not Graduate,Yes,3470,0,105.0,360.0,1.0,Semiurban,Y
+LP001796,Female,Yes,0,Graduate,Yes,7104,0,155.0,120.0,1.0,Semiurban,Y
+LP001797,Female,No,3+,Graduate,No,6447,0,133.0,180.0,1.0,Rural,Y
+LP001798,Male,Yes,0,Graduate,No,8728,2687,227.0,360.0,1.0,Urban,Y
+LP001799,Male,Yes,0,Graduate,Yes,5141,0,118.0,300.0,1.0,Urban,Y
+LP001800,Male,Yes,3+,Not Graduate,,3683,3314,202.0,480.0,1.0,Urban,Y
+LP001801,Female,Yes,0,Not Graduate,No,3573,0,,360.0,1.0,Rural,Y
+LP001802,Male,Yes,1,Not Graduate,Yes,3560,0,73.0,360.0,0.0,Rural,N
+LP001803,Female,No,0,Graduate,Yes,4596,1505,185.0,240.0,1.0,Rural,Y
+LP001804,Female,Yes,1,Graduate,No,3194,0,54.0,360.0,0.0,Semiurban,N
+LP001805,Male,Yes,,Graduate,Yes,9499,634,277.0,360.0,1.0,Rural,Y
+LP001806,Male,Yes,0,Not Graduate,No,2460,1422,117.0,360.0,1.0,Semiurban,Y
+LP001807,Female,Yes,3+,Graduate,No,7789,0,261.0,360.0,1.0,Urban,Y
+LP001808,Male,No,0,Graduate,Yes,5410,4371,224.0,360.0,1.0,Semiurban,Y
+LP001809,,No,0,Not Graduate,Yes,2489,0,50.0,300.0,0.0,Semiurban,N
+LP001810,Female,No,0,Graduate,No,6557,1246,203.0,240.0,1.0,Urban,Y
+LP001811,Male,No,3+,Not Graduate,Yes,6717,718,148.0,360.0,1.0,Semiurban,Y
+LP001812,Female,No,0,Not Graduate,Yes,3964,0,107.0,360.0,1.0,Urban,Y
+LP001813,Female,Yes,2,Not Graduate,Yes,4450,0,68.0,360.0,0.0,Semiurban,N
+LP001814,Female,No,3+,Graduate,No,6827,0,139.0,360.0,1.0,Rural,Y
+LP001815,Female,No,0,Not Graduate,Yes,3222,0,77.0,360.0,0.0,Urban,N
+LP001816,Male,No,0,Graduate,Yes,5740,2565,238.0,240.0,0.0,Urban,N
+LP001817,Female,Yes,2,Graduate,Yes,5705,3945,217.0,120.0,1.0,Urban,Y
+LP001818,Male,Yes,0,Graduate,No,10421,0,287.0,120.0,1.0,Urban,Y
+LP001819,Female,Yes,0,Not Graduate,No,2663,445,65.0,360.0,0.0,Urban,N
+LP001820,Male,Yes,2,Graduate,No,5823,0,190.0,360.0,1.0,Urban,Y
+LP001821,Female,No,0,Not Graduate,Yes,7369,1294,248.0,360.0,1.0,Semiurban,Y
+LP001822,Male,Yes,0,Not Graduate,No,5958,0,129.0,360.0,1.0,Urban,Y
+LP001823,Male,No,0,Graduate,No,9355,0,265.0,360.0,1.0,Rural,Y
+LP001824,Female,No,3+,Graduate,Yes,4892,3353,284.0,360.0,1.0,Urban,Y
+LP001825,Female,Yes,0,Not Graduate,No,5942,0,127.0,240.0,1.0,Rural,Y
+LP001826,Female,No,1,Not Graduate,Yes,2931,2194,,300.0,1.0,Rural,Y
+LP001827,Female,Yes,0,Not Graduate,Yes,2627,977,71.0,120.0,1.0,Urban,Y
+LP001828,Male,Yes,0,Not Graduate,No,2526,664,103.0,,1.0,Rural,Y
+LP001829,Female,Yes,0,Graduate,Yes,6068,1345,128.0,360.0,1.0,Urban,Y
+LP001830,,No,0,Graduate,Yes,6467,0,173.0,240.0,1.0,Urban,Y
+LP001831,Male,Yes,1,Not Graduate,Yes,1500,2996,109.0,240.0,1.0,Semiurban,Y
+LP001832,Female,No,0,Graduate,,7667,0,124.0,360.0,1.0,Semiurban,Y
+LP001833,Male,No,2,Not Graduate,No,1500,3061,114.0,360.0,1.0,Rural,Y
+LP001834,Male,No,3+,Graduate,Yes,8455,0,136.0,360.0,1.0,Semiurban,Y
+LP001835,Male,No,0,Not Graduate,No,1685,0,52.0,360.0,0.0,Urban,N
+LP001836,Female,No,0,Not Graduate,Yes,6008,3128,148.0,360.0,1.0,Rural,Y
+LP001837,Male,Yes,0,Graduate,No,4589,0,97.0,480.0,1.0,Urban,Y
+LP001838,Female,Yes,0,Not Graduate,No,3416,3337,196.0,180.0,1.0,Rural,Y
+LP001839,Male,Yes,1,Not Graduate,No,3614,3308,221.0,300.0,1.0,Urban,Y
+LP001840,Male,Yes,3+,Graduate,Yes,4158,2754,173.0,480.0,1.0,Semiurban,Y
+LP001841,Female,No,2,Not Graduate,No,1500,0,50.0,360.0,1.0,Semiurban,Y
+LP001842,Male,Yes,3+,Not Graduate,Yes,3333,1144,79.0,360.0,1.0,Semiurban,Y
+LP001843,Male,No,0,Not Graduate,Yes,2396,4354,123.0,300.0,1.0,Rural,Y
+LP001844,Female,No,3+,Not Graduate,No,5136,3413,152.0,240.0,1.0,Semiurban,Y
+LP001845,Female,No,0,Graduate,No,3815,0,121.0,480.0,0.0,Rural,N
+LP001846,Female,No,3+,Graduate,Yes,5367,4319,192.0,360.0,1.0,Urban,Y
+LP001847,Female,Yes,1,Graduate,Yes,6283,0,152.0,180.0,1.0,Rural,Y
+LP001848,Female,Yes,0,Graduate,No,10638,3089,260.0,360.0,1.0,Rural,Y
+LP001849,Male,No,0,Not Graduate,Yes,3788,2036,197.0,240.0,1.0,Urban,Y
+LP001850,Female,Yes,3+,Not Graduate,No,3700,2271,115.0,300.0,1.0,Urban,Y
+LP001851,Female,No,1,Graduate,Yes,7416,0,171.0,300.0,1.0,Semiurban,Y
+LP001852,Male,No,0,Graduate,Yes,7913,1321,217.0,480.0,1.0,Rural,Y
+LP001853,Female,No,0,Graduate,No,3337,0,96.0,360.0,1.0,Urban,Y
+LP001854,Male,Yes,2,Graduate,No,2327,3261,175.0,360.0,1.0,Semiurban,Y
+LP001855,Female,,0,Not Graduate,Yes,1844,0,52.0,300.0,0.0,Semiurban,N
+LP001856,Male,No,1,Graduate,Yes,6777,0,234.0,360.0,1.0,Semiurban,Y
+LP001857,Male,No,,Graduate,Yes,10985,0,,360.0,1.0,Rural,Y
+LP001858,Female,No,0,Not Graduate,No,3490,3757,170.0,480.0,1.0,Rural,Y
+LP001859,Female,No,0,Graduate,No,6163,0,196.0,360.0,1.0,Rural,Y
+LP001860,Male,Yes,2,Graduate,Yes,5802,3878,,360.0,1.0,Rural,Y
+LP001861,Male,No,0,Graduate,No,5419,2901,160.0,360.0,1.0,Semiurban,Y
+LP001862,Female,Yes,0,Not Graduate,,3982,1497,152.0,360.0,0.0,Rural,N
+LP001863,Male,No,0,Not Graduate,No,4988,2237,223.0,360.0,1.0,Urban,Y
+LP001864,,Yes,2,Not Graduate,No,2366,0,62.0,360.0,1.0,Semiurban,Y
+LP001865,Female,Yes,2,Not Graduate,Yes,4304,1152,124.0,360.0,1.0,Rural,Y
+LP001866,Female,Yes,0,Graduate,Yes,6056,2486,262.0,360.0,1.0,Semiurban,Y
+LP001867,Male,No,0,Graduate,Yes,8171,0,225.0,360.0,1.0,Urban,Y
+LP001868,Male,No,0,Graduate,No,6949,2462,287.0,240.0,1.0,Semiurban,Y
+LP001869,Male,No,2,Graduate,No,7635,0,136.0,120.0,1.0,Semiurban,Y
+LP001870,Male,Yes,0,Not Graduate,Yes,5585,0,138.0,360.0,,Urban,Y
+LP001871,Male,No,0,Graduate,Yes,7115,2515,216.0,360.0,1.0,Rural,Y
+LP001872,Male,Yes,1,Graduate,,3376,902,149.0,360.0,1.0,Semiurban,Y
+LP001873,Female,Yes,0,Graduate,Yes,5389,1585,210.0,300.0,1.0,Rural,Y
+LP001874,Female,Yes,,Graduate,No,5626,0,106.0,180.0,1.0,Semiurban,Y
+LP001875,Female,No,0,Not Graduate,Yes,3584,0,67.0,360.0,0.0,Semiurban,N
+LP001876,Female,Yes,2,Not Graduate,No,4294,2394,156.0,,1.0,Rural,Y
+LP001877,Female,Yes,1,Not Graduate,Yes,4229,0,138.0,480.0,1.0,Rural,Y
+LP001878,Female,No,0,Graduate,No,6128,0,114.0,300.0,1.0,Urban,Y
+LP001879,Female,Yes,0,Graduate,No,2049,0,53.0,360.0,1.0,Urban,Y
+LP001880,Male,Yes,0,Not Graduate,Yes,2090,2283,122.0,360.0,1.0,Rural,Y
+LP001881,Male,Yes,2,Not Graduate,Yes,1685,3399,119.0,240.0,1.0,Urban,Y
+LP001882,Male,Yes,0,Graduate,No,9061,0,288.0,360.0,1.0,Semiurban,Y
+LP001883,Male,Yes,0,Not Graduate,,5328,0,160.0,360.0,1.0,Semiurban,Y
+LP001884,Male,No,0,Not Graduate,No,3179,4736,271.0,240.0,1.0,Rural,Y
+LP001885,Male,Yes,2,Graduate,,6297,1994,267.0,360.0,1.0,Urban,Y
+LP001886,Female,Yes,3+,Graduate,No,4773,2046,108.0,120.0,1.0,Rural,Y
+LP001887,Female,No,1,Graduate,No,5223,0,111.0,240.0,1.0,Semiurban,Y
+LP001888,Female,No,1,Graduate,No,6340,2740,313.0,360.0,1.0,Semiurban,Y
+LP001889,Female,Yes,0,Graduate,Yes,6006,3155,151.0,360.0,0.0,Urban,N
+LP001890,Male,No,0,Graduate,No,8381,3924,261.0,360.0,1.0,Urban,Y
+LP001891,Male,Yes,3+,Not Graduate,No,1500,0,50.0,360.0,0.0,Urban,N
+LP001892,Female,Yes,0,Graduate,Yes,7868,0,258.0,240.0,1.0,Urban,Y
+LP001893,Female,No,0,Graduate,No,3266,0,58.0,360.0,1.0,Semiurban,Y
+LP001894,Female,Yes,0,Not Graduate,No,3162,0,59.0,240.0,1.0,Rural,Y
+LP001895,Female,Yes,1,Graduate,Yes,3659,0,58.0,120.0,0.0,Rural,N
+LP001896,Female,Yes,3+,Not Graduate,No,1500,0,50.0,360.0,0.0,Semiurban,N
+LP001897,Male,No,1,Not Graduate,Yes,4312,0,108.0,360.0,1.0,Rural,Y
+LP001898,Male,Yes,0,Graduate,Yes,7518,0,248.0,240.0,1.0,Urban,Y
+LP001899,Male,Yes,3+,Graduate,,4846,0,155.0,360.0,1.0,Rural,Y
+LP001900,Male,No,0,Graduate,No,4907,3087,203.0,240.0,1.0,Urban,Y
+LP001901,Female,No,0,Not Graduate,No,1500,2775,85.0,360.0,1.0,Rural,Y
+LP001902,,Yes,0,Graduate,Yes,5969,3368,299.0,360.0,1.0,Urban,Y
+LP001903,Female,No,0,Graduate,Yes,6239,1040,164.0,,1.0,Rural,Y
+LP001904,Female,Yes,0,Not Graduate,No,5294,0,123.0,480.0,0.0,Rural,N
+LP001905,Female,Yes,0,Not Graduate,No,3262,0,112.0,360.0,0.0,Semiurban,N
+LP001906,Female,Yes,0,Not Graduate,Yes,3459,1100,69.0,120.0,1.0,Rural,Y
+LP001907,Female,No,0,Not Graduate,,2835,0,50.0,360.0,1.0,Semiurban,Y
+LP001908,Male,Yes,2,Graduate,Yes,4230,0,141.0,300.0,1.0,Urban,Y
+LP001909,Female,No,0,Graduate,No,5654,5067,,240.0,1.0,Rural,Y
+LP001910,Male,Yes,0,Not Graduate,Yes,1500,0,50.0,360.0,1.0,Semiurban,Y
+LP001911,Female,Yes,0,Not Graduate,No,1500,4706,178.0,360.0,1.0,Rural,Y
+LP001912,Female,No,0,Graduate,No,5581,0,,480.0,1.0,Urban,Y
+LP001913,Female,,2,Not Graduate,Yes,2496,0,50.0,360.0,1.0,Semiurban,Y
+LP001914,Male,No,2,Graduate,No,8079,1591,304.0,360.0,1.0,Semiurban,Y
+LP001915,Male,Yes,0,Not Graduate,Yes,6239,0,177.0,,1.0,Rural,Y
+LP001916,Male,No,1,Graduate,Yes,7355,0,132.0,360.0,0.0,Semiurban,N
+LP001917,Female,No,0,Graduate,No,5024,0,174.0,360.0,0.0,Semiurban,N
+LP001918,Female,Yes,0,Graduate,,10314,0,308.0,300.0,1.0,Semiurban,Y
+LP001919,Female,,0,Graduate,No,4788,0,98.0,360.0,1.0,Urban,Y
+LP001920,Male,Yes,0,Graduate,No,7484,0,157.0,360.0,1.0,Semiurban,Y
+LP001921,Female,,0,Not Graduate,No,3948,0,71.0,360.0,0.0,Semiurban,N
+LP001922,Female,Yes,0,Graduate,No,8603,4842,353.0,360.0,1.0,Urban,Y
+LP001923,Female,No,0,Not Graduate,No,3548,1369,133.0,240.0,1.0,Semiurban,Y
+LP001924,Female,Yes,1,Not Graduate,No,4189,0,65.0,,0.0,Urban,N
+LP001925,Female,No,2,Graduate,Yes,4644,5520,187.0,360.0,1.0,Rural,Y
+LP001926,Female,Yes,0,Graduate,No,6273,1952,223.0,360.0,1.0,Urban,Y
+LP001927,Female,Yes,3+,Graduate,Yes,6369,0,151.0,300.0,1.0,Urban,Y
+LP001928,Male,Yes,1,Graduate,Yes,3305,0,58.0,120.0,1.0,Rural,Y
+LP001929,Female,Yes,1,Not Graduate,Yes,2042,4300,167.0,360.0,1.0,Rural,Y
+LP001930,Male,Yes,0,Not Graduate,Yes,2514,929,60.0,360.0,0.0,Urban,N
+LP001931,Female,Yes,0,Not Graduate,No,4304,0,95.0,360.0,1.0,Urban,Y
+LP001932,Male,No,,Graduate,,8371,3578,403.0,480.0,1.0,Semiurban,Y
+LP001933,Female,Yes,0,Not Graduate,Yes,4994,0,82.0,480.0,1.0,Semiurban,Y
+LP001934,Male,No,3+,Not Graduate,Yes,2364,367,67.0,240.0,,Semiurban,N
+LP001935,Male,No,0,Not Graduate,Yes,5752,0,92.0,360.0,1.0,Urban,Y
+LP001936,Male,No,0,Not Graduate,Yes,3015,0,70.0,240.0,0.0,Rural,N
+LP001937,Female,No,0,Not Graduate,Yes,3123,0,52.0,120.0,1.0,Rural,Y
+LP001938,Male,Yes,3+,Graduate,Yes,8656,0,151.0,240.0,1.0,Urban,Y
+LP001939,Male,No,0,Not Graduate,No,4334,3183,211.0,180.0,1.0,Semiurban,Y
+LP001940,Female,Yes,0,Not Graduate,No,6747,1534,172.0,360.0,1.0,Semiurban,Y
+LP001941,Male,Yes,0,Not Graduate,No,4891,0,93.0,240.0,0.0,Semiurban,N
+LP001942,Male,Yes,0,Graduate,Yes,6114,2902,261.0,360.0,1.0,Rural,Y
+LP001943,Male,No,0,Not Graduate,No,5792,3261,151.0,300.0,1.0,Semiurban,Y
+LP001944,Female,No,0,Graduate,Yes,7076,0,199.0,360.0,1.0,Semiurban,Y
+LP001945,Female,Yes,3+,Not Graduate,No,5108,1952,189.0,360.0,1.0,Rural,Y
+LP001946,Female,Yes,2,Not Graduate,No,2241,932,107.0,360.0,1.0,Semiurban,Y
+LP001947,Female,Yes,3+,Not Graduate,Yes,1500,0,50.0,360.0,,Rural,N
+LP001948,Female,No,1,Graduate,No,10112,0,285.0,360.0,1.0,Semiurban,Y
+LP001949,Female,Yes,0,Graduate,No,3793,0,59.0,,1.0,Semiurban,Y
+LP001950,Male,Yes,0,Not Graduate,Yes,3168,0,63.0,360.0,1.0,Rural,Y
+LP001951,Male,Yes,3+,Graduate,Yes,5446,0,85.0,360.0,1.0,Rural,Y
+LP001952,Male,Yes,3+,Not Graduate,No,3961,0,126.0,360.0,1.0,Semiurban,Y
+LP001953,Female,Yes,0,Not Graduate,Yes,4723,3790,168.0,360.0,1.0,Rural,Y
+LP001954,Male,No,3+,Graduate,Yes,4833,0,148.0,360.0,1.0,Rural,Y
+LP001955,Female,Yes,0,Graduate,No,5665,2923,,120.0,1.0,Semiurban,Y
+LP001956,Female,Yes,0,Graduate,Yes,5502,0,192.0,180.0,1.0,Urban,Y
+LP001957,Female,Yes,2,Graduate,No,9214,3236,316.0,360.0,1.0,Urban,Y
+LP001958,Male,No,0,Not Graduate,Yes,4602,0,137.0,240.0,1.0,Urban,Y
+LP001959,Female,,0,Graduate,No,7325,4260,314.0,360.0,1.0,Rural,Y
+LP001960,Male,Yes,2,Not Graduate,Yes,3771,554,133.0,360.0,0.0,Urban,N
+LP001961,Male,No,1,Graduate,Yes,6799,1522,127.0,240.0,1.0,Rural,Y
+LP001962,Female,Yes,0,Graduate,No,4942,0,90.0,180.0,1.0,Semiurban,Y
+LP001963,Female,No,0,Graduate,No,7172,0,236.0,360.0,1.0,Semiurban,Y
+LP001964,Male,Yes,2,Not Graduate,No,5357,2531,217.0,360.0,1.0,Rural,Y
+LP001965,Male,Yes,2,Graduate,Yes,6617,5053,313.0,360.0,1.0,Semiurban,Y
+LP001966,Male,,3+,Graduate,Yes,6481,0,141.0,360.0,1.0,Semiurban,Y
+LP001967,Female,No,0,Not Graduate,Yes,7402,3348,170.0,480.0,1.0,Semiurban,Y
+LP001968,Female,Yes,0,Graduate,Yes,2478,0,61.0,300.0,0.0,Urban,N
+LP001969,Male,Yes,1,Graduate,Yes,7506,0,238.0,360.0,1.0,Urban,Y
+LP001970,Male,Yes,0,Graduate,No,6762,0,228.0,360.0,1.0,Semiurban,Y
+LP001971,Female,No,3+,Graduate,No,8579,3509,300.0,,1.0,Urban,Y
+LP001972,Male,No,2,Graduate,Yes,5723,0,143.0,300.0,1.0,Semiurban,Y
+LP001973,Male,No,3+,Graduate,No,3551,0,103.0,360.0,1.0,Urban,Y
+LP001974,Male,Yes,,Not Graduate,Yes,3186,1224,89.0,240.0,1.0,Urban,Y
+LP001975,Male,Yes,3+,Graduate,Yes,4838,0,120.0,360.0,0.0,Semiurban,N
+LP001976,Female,No,1,Graduate,No,7177,0,201.0,240.0,1.0,Rural,Y
+LP001977,Female,No,2,Not Graduate,No,6004,3092,190.0,300.0,1.0,Rural,Y
+LP001978,Male,No,0,Not Graduate,No,1706,3166,106.0,360.0,1.0,Urban,Y
+LP001979,Female,No,1,Graduate,No,8393,0,162.0,360.0,1.0,Rural,Y
+LP001980,Female,No,0,Not Graduate,No,2585,0,85.0,300.0,0.0,Semiurban,N
+LP001981,Male,No,0,Graduate,Yes,5731,2522,252.0,240.0,1.0,Semiurban,Y
+LP001982,Male,Yes,2,Graduate,No,4430,3472,239.0,360.0,0.0,Semiurban,N
+LP001983,Male,No,3+,Graduate,No,5758,3129,295.0,360.0,1.0,Urban,Y
+LP001984,Male,Yes,2,Graduate,No,4225,1843,96.0,300.0,1.0,Urban,Y
+LP001985,Male,Yes,0,Graduate,No,7444,1940,,360.0,1.0,Rural,Y
+LP001986,Female,Yes,0,Graduate,Yes,9453,1900,350.0,240.0,1.0,Semiurban,Y
+LP001987,Female,Yes,0,Not Graduate,Yes,3837,0,131.0,360.0,0.0,Rural,N
+LP001988,Female,No,0,Graduate,No,7865,0,196.0,360.0,1.0,Rural,Y
+LP001989,Female,Yes,1,Graduate,No,3163,0,75.0,360.0,1.0,Urban,Y
+LP001990,Male,Yes,1,Graduate,No,2948,4393,122.0,360.0,1.0,Rural,Y
+LP001991,Male,Yes,2,Not Graduate,No,2672,0,58.0,240.0,1.0,Rural,Y
+LP001992,Male,No,1,Not Graduate,No,7337,0,205.0,360.0,1.0,Semiurban,Y
+LP001993,Male,Yes,0,Graduate,No,4871,0,74.0,360.0,0.0,Urban,N
+LP001994,Male,Yes,3+,Not Graduate,Yes,3776,4813,218.0,240.0,1.0,Semiurban,Y
+LP001995,Male,No,3+,Not Graduate,No,6509,5592,271.0,360.0,1.0,Urban,Y
+LP001996,Female,No,0,Graduate,No,8416,4036,366.0,360.0,1.0,Urban,Y
+LP001997,Female,Yes,0,Graduate,Yes,7185,0,250.0,120.0,1.0,Semiurban,Y
+LP001998,Female,No,0,Not Graduate,Yes,4667,0,129.0,360.0,1.0,Rural,Y
+LP001999,Female,No,2,Not Graduate,No,2673,0,81.0,480.0,1.0,Semiurban,Y
+LP002000,Male,Yes,0,Graduate,No,4363,0,114.0,240.0,1.0,Semiurban,Y
+LP002001,Female,No,3+,Not Graduate,Yes,3494,0,107.0,480.0,1.0,Urban,Y
+LP002002,Male,Yes,0,Graduate,No,5659,0,194.0,240.0,1.0,Rural,Y
+LP002003,Female,,0,Not Graduate,No,2820,3544,185.0,360.0,1.0,Semiurban,Y
+LP002004,Male,Yes,3+,Not Graduate,Yes,4932,2632,198.0,360.0,1.0,Rural,Y
+LP002005,Female,No,0,Not Graduate,No,5716,787,142.0,360.0,1.0,Semiurban,Y
+LP002006,Male,No,0,Graduate,Yes,5612,0,143.0,120.0,1.0,Rural,Y
+LP002007,Female,Yes,1,Graduate,No,4566,0,104.0,480.0,0.0,Semiurban,N
+LP002008,Male,No,3+,Not Graduate,No,3375,0,101.0,360.0,1.0,Semiurban,Y
+LP002009,Male,Yes,2,Graduate,Yes,5756,0,182.0,240.0,1.0,Rural,Y
+LP002010,Male,No,3+,Graduate,Yes,9026,0,256.0,,1.0,Semiurban,Y
+LP002011,Female,Yes,3+,Not Graduate,No,4446,963,153.0,180.0,0.0,Semiurban,N
+LP002012,Male,No,0,Graduate,No,9708,0,290.0,360.0,1.0,Urban,Y
+LP002013,Male,No,0,Graduate,No,8442,0,281.0,240.0,1.0,Urban,Y
+LP002014,Male,Yes,2,Graduate,No,7164,0,233.0,480.0,1.0,Rural,Y
+LP002015,Male,Yes,0,Not Graduate,No,3160,0,56.0,360.0,1.0,Urban,Y
+LP002016,Male,Yes,3+,Not Graduate,No,2060,0,51.0,360.0,1.0,Rural,Y
+LP002017,Male,Yes,,Not Graduate,Yes,2941,4133,135.0,360.0,1.0,Rural,Y
+LP002018,Female,Yes,0,Not Graduate,Yes,6326,4814,214.0,300.0,0.0,Rural,N
+LP002019,Male,No,0,Not Graduate,No,2766,820,101.0,480.0,,Rural,Y
+LP002020,Male,Yes,0,Not Graduate,No,3711,0,,480.0,0.0,Rural,N
+LP002021,Male,No,2,Not Graduate,No,3984,2278,153.0,300.0,1.0,Semiurban,Y
+LP002022,Female,No,0,Graduate,Yes,5067,0,154.0,480.0,1.0,Rural,Y
+LP002023,Male,No,3+,Graduate,Yes,2810,0,60.0,480.0,1.0,Urban,Y
+LP002024,Female,No,0,Not Graduate,Yes,4270,1700,113.0,240.0,0.0,Rural,N
+LP002025,Male,No,0,Graduate,Yes,3660,0,116.0,360.0,0.0,Rural,N
+LP002026,Female,Yes,3+,Not Graduate,,3458,5158,260.0,180.0,1.0,Urban,Y
+LP002027,Female,No,3+,Not Graduate,No,5991,1814,,360.0,1.0,Semiurban,Y
+LP002028,Male,No,0,Graduate,No,4795,3203,223.0,240.0,1.0,Urban,Y
+LP002029,Female,Yes,0,Not Graduate,No,2002,0,62.0,120.0,0.0,Rural,N
+LP002030,Male,No,2,Not Graduate,Yes,3952,3649,175.0,360.0,1.0,Urban,Y
+LP002031,Female,No,0,Not Graduate,No,5340,2349,161.0,300.0,1.0,Semiurban,Y
+LP002032,,No,2,Not Graduate,No,3194,0,59.0,360.0,1.0,Rural,Y
+LP002033,Male,No,3+,Not Graduate,Yes,2183,1259,93.0,360.0,0.0,Rural,N
+LP002034,Male,No,0,Graduate,No,5547,0,120.0,300.0,1.0,Urban,Y
+LP002035,Female,No,0,Not Graduate,No,4051,3870,213.0,360.0,1.0,Urban,Y
+LP002036,Male,Yes,0,Graduate,Yes,4393,4739,215.0,300.0,1.0,Rural,Y
+LP002037,Female,Yes,0,Not Graduate,Yes,3093,0,106.0,360.0,1.0,Urban,Y
+LP002038,Male,No,3+,Not Graduate,No,3467,0,,360.0,1.0,Semiurban,Y
+LP002039,Female,Yes,2,Not Graduate,No,2379,0,61.0,360.0,1.0,Semiurban,Y
+LP002040,Female,Yes,2,Not Graduate,No,4826,3605,257.0,300.0,1.0,Semiurban,Y
+LP002041,Female,No,0,Graduate,Yes,5437,2600,226.0,300.0,1.0,Rural,Y
+LP002042,Female,Yes,0,Graduate,No,7031,0,191.0,360.0,1.0,Semiurban,Y
+LP002043,Female,No,0,Graduate,,2874,0,63.0,360.0,1.0,Rural,Y
+LP002044,Male,No,0,Graduate,Yes,4941,3691,226.0,360.0,1.0,Urban,Y
+LP002045,,No,2,Not Graduate,No,1618,0,50.0,240.0,1.0,Rural,Y
+LP002046,Male,No,1,Not Graduate,Yes,3940,0,101.0,360.0,0.0,Urban,N
+LP002047,Male,No,0,Graduate,No,3286,3199,142.0,300.0,1.0,Semiurban,Y
+LP002048,Male,No,0,Not Graduate,Yes,3446,77,87.0,,0.0,Rural,N
+LP002049,Female,No,0,Not Graduate,No,5247,1398,190.0,180.0,1.0,Semiurban,Y
+LP002050,Female,Yes,1,Graduate,Yes,4379,2800,179.0,180.0,1.0,Semiurban,Y
+LP002051,Female,Yes,0,Not Graduate,Yes,5222,976,95.0,360.0,1.0,Semiurban,Y
+LP002052,Male,Yes,0,Graduate,Yes,6123,0,179.0,240.0,1.0,Urban,Y
+LP002053,Male,No,0,Not Graduate,Yes,4143,3539,,360.0,1.0,Urban,Y
+LP002054,Male,Yes,0,Graduate,Yes,6352,1949,237.0,360.0,1.0,Semiurban,Y
+LP002055,Male,No,3+,Graduate,Yes,4344,0,137.0,180.0,1.0,Rural,Y
+LP002056,Male,No,0,Not Graduate,No,3629,891,77.0,360.0,1.0,Semiurban,Y
+LP002057,Male,No,0,Not Graduate,,1500,3154,143.0,300.0,1.0,Urban,Y
+LP002058,Female,No,2,Not Graduate,No,4855,0,116.0,360.0,0.0,Semiurban,N
+LP002059,Male,Yes,0,Not Graduate,Yes,1500,0,50.0,360.0,1.0,Rural,Y
+LP002060,Female,No,2,Not Graduate,Yes,1985,3428,156.0,240.0,1.0,Rural,Y
+LP002061,Male,Yes,3+,Not Graduate,Yes,6586,2531,184.0,360.0,1.0,Semiurban,Y
+LP002062,Female,Yes,3+,Graduate,No,4543,2225,,480.0,,Semiurban,Y
+LP002063,Male,No,3+,Graduate,Yes,8749,0,185.0,300.0,1.0,Rural,Y
+LP002064,Male,Yes,0,Not Graduate,Yes,2531,1301,122.0,360.0,1.0,Semiurban,Y
+LP002065,,Yes,0,Graduate,No,5034,1070,124.0,480.0,1.0,Semiurban,Y
+LP002066,Male,No,1,Graduate,Yes,6245,0,186.0,360.0,1.0,Semiurban,Y
+LP002067,Female,Yes,0,Not Graduate,No,5937,0,111.0,360.0,1.0,Urban,Y
+LP002068,Female,Yes,0,Graduate,No,6646,0,171.0,,1.0,Rural,Y
+LP002069,Female,Yes,,Not Graduate,Yes,3121,0,83.0,360.0,1.0,Rural,Y
+LP002070,,No,2,Graduate,No,5416,155,111.0,360.0,1.0,Rural,Y
+LP002071,Female,No,3+,Not Graduate,No,4824,2383,143.0,300.0,1.0,Semiurban,Y
+LP002072,Male,Yes,0,Not Graduate,No,3229,0,59.0,,1.0,Semiurban,Y
+LP002073,Female,No,,Graduate,Yes,12386,2948,463.0,300.0,1.0,Semiurban,Y
+LP002074,Female,Yes,1,Graduate,Yes,4496,0,84.0,360.0,1.0,Urban,Y
+LP002075,Male,No,3+,Not Graduate,No,2860,4222,144.0,480.0,1.0,Rural,Y
+LP002076,Female,Yes,0,Not Graduate,No,3669,0,86.0,360.0,0.0,Rural,N
+LP002077,Male,No,0,Graduate,No,3123,3878,107.0,360.0,1.0,Urban,Y
+LP002078,Female,Yes,0,Not Graduate,No,2497,5309,232.0,360.0,1.0,Semiurban,Y
+LP002079,Male,Yes,0,Not Graduate,No,5120,1829,186.0,480.0,1.0,Urban,Y
+LP002080,Female,Yes,0,Not Graduate,Yes,5421,0,150.0,300.0,,Rural,Y
+LP002081,Female,Yes,3+,Graduate,No,6135,3779,293.0,360.0,,Urban,Y
+LP002082,,No,0,Not Graduate,No,4227,1230,97.0,360.0,1.0,Semiurban,Y
+LP002083,Female,No,2,Graduate,Yes,4712,0,92.0,360.0,1.0,Urban,Y
+LP002084,,Yes,0,Not Graduate,No,5044,0,124.0,120.0,0.0,Semiurban,N
+LP002085,Female,Yes,1,Graduate,No,5330,1894,179.0,360.0,0.0,Semiurban,N
+LP002086,Male,Yes,2,Graduate,No,4089,3135,251.0,360.0,1.0,Semiurban,Y
+LP002087,Female,Yes,1,Graduate,Yes,10125,898,240.0,360.0,1.0,Semiurban,Y
+LP002088,Male,No,1,Graduate,No,6048,0,117.0,360.0,1.0,Rural,Y
+LP002089,Female,No,1,Graduate,,8824,2380,328.0,360.0,1.0,Urban,Y
+LP002090,Male,Yes,0,Graduate,Yes,6904,906,266.0,360.0,1.0,Rural,Y
+LP002091,Male,No,0,Not Graduate,Yes,4142,2219,123.0,360.0,1.0,Urban,Y
+LP002092,Male,No,0,Graduate,No,7971,0,189.0,240.0,1.0,Rural,Y
+LP002093,Male,Yes,0,Graduate,Yes,8374,6384,439.0,360.0,1.0,Rural,Y
+LP002094,Male,,0,Graduate,No,7159,0,161.0,360.0,1.0,Urban,Y
+LP002095,Male,No,3+,Not Graduate,Yes,3988,2791,113.0,360.0,1.0,Rural,Y
+LP002096,Female,No,0,Graduate,Yes,5293,3007,145.0,240.0,1.0,Semiurban,Y
+LP002097,Male,No,0,Not Graduate,Yes,3056,0,56.0,360.0,1.0,Urban,Y
+LP002098,Male,No,3+,Graduate,Yes,6336,0,120.0,360.0,1.0,Rural,Y
+LP002099,Female,Yes,2,Not Graduate,Yes,5476,990,101.0,360.0,1.0,Rural,Y
+LP002100,Male,Yes,0,Not Graduate,,5209,0,181.0,240.0,1.0,Rural,Y
+LP002101,Female,Yes,3+,Graduate,No,8634,0,284.0,300.0,1.0,Rural,Y
+LP002102,Male,No,0,Graduate,Yes,5763,0,101.0,480.0,1.0,Urban,Y
+LP002103,Female,No,3+,Graduate,Yes,1756,0,50.0,360.0,1.0,Rural,Y
+LP002104,Female,Yes,0,Not Graduate,Yes,2588,4445,236.0,120.0,1.0,Rural,Y
+LP002105,Male,Yes,0,Graduate,Yes,5954,0,127.0,360.0,1.0,Rural,Y
+LP002106,Female,No,3+,Not Graduate,No,2001,1742,64.0,300.0,1.0,Semiurban,Y
+LP002107,Male,No,0,Not Graduate,No,4760,3320,229.0,360.0,,Semiurban,Y
+LP002108,Female,Yes,3+,Graduate,Yes,5522,0,133.0,240.0,1.0,Semiurban,Y
+LP002109,Female,No,0,Graduate,Yes,5266,0,178.0,480.0,,Urban,N
+LP002110,Male,Yes,2,Not Graduate,Yes,2912,1116,103.0,120.0,1.0,Semiurban,Y
+LP002111,Male,No,0,Graduate,Yes,9230,2016,337.0,240.0,1.0,Semiurban,Y
+LP002112,Male,No,0,Not Graduate,No,5325,0,94.0,480.0,0.0,Urban,N
+LP002113,Female,Yes,3+,Graduate,Yes,9042,3997,232.0,360.0,1.0,Urban,Y
+LP002114,Male,No,2,Not Graduate,No,2852,3105,118.0,360.0,1.0,Urban,Y
+LP002115,Female,Yes,2,Graduate,Yes,5951,0,169.0,360.0,1.0,Urban,Y
+LP002116,Male,No,0,Not Graduate,No,2144,2986,132.0,360.0,0.0,Urban,N
+LP002117,Female,No,3+,Graduate,No,3641,4281,159.0,360.0,1.0,Rural,Y
+LP002118,Female,No,0,Graduate,Yes,5070,2801,213.0,360.0,1.0,Rural,Y
+LP002119,Female,No,0,Graduate,No,6566,2111,257.0,480.0,1.0,Semiurban,Y
+LP002120,Female,No,0,Graduate,No,7173,0,178.0,360.0,1.0,Semiurban,Y
+LP002121,Female,No,1,Not Graduate,Yes,2787,3806,176.0,360.0,,Urban,Y
+LP002122,Male,No,1,Not Graduate,No,1500,2689,66.0,360.0,1.0,Rural,Y
+LP002123,Male,No,2,Not Graduate,Yes,6408,0,119.0,360.0,1.0,Rural,Y
+LP002124,Female,No,0,Not Graduate,No,1999,1483,69.0,360.0,,Urban,Y
+LP002125,Female,Yes,0,Not Graduate,No,4270,2769,215.0,240.0,1.0,Rural,Y
+LP002126,Male,No,2,Graduate,,6701,3233,211.0,360.0,1.0,Urban,Y
+LP002127,Female,No,,Not Graduate,No,4452,4164,294.0,360.0,1.0,Urban,Y
+LP002128,Female,Yes,0,Graduate,Yes,6819,0,199.0,480.0,1.0,Semiurban,Y
+LP002129,Female,No,0,Not Graduate,Yes,3138,3508,197.0,360.0,1.0,Rural,Y
+LP002130,Female,Yes,0,Graduate,Yes,9799,2301,343.0,300.0,1.0,Rural,Y
+LP002131,Male,Yes,3+,Not Graduate,Yes,2038,0,50.0,480.0,1.0,Semiurban,Y
+LP002132,Male,No,0,Not Graduate,No,5160,2319,217.0,480.0,1.0,Rural,Y
+LP002133,Male,No,0,Graduate,Yes,1654,0,52.0,360.0,1.0,Semiurban,Y
+LP002134,Female,No,0,Graduate,No,7694,1697,262.0,360.0,1.0,Urban,Y
+LP002135,Male,No,1,Not Graduate,No,3364,0,,120.0,1.0,Rural,Y
+LP002136,Female,No,3+,Graduate,Yes,6663,2785,,360.0,1.0,Semiurban,Y
+LP002137,Male,No,0,Graduate,No,7418,0,178.0,360.0,1.0,Semiurban,Y
+LP002138,Female,Yes,2,Not Graduate,Yes,2846,3269,98.0,360.0,1.0,Semiurban,Y
+LP002139,Male,No,2,Graduate,Yes,5480,3608,276.0,480.0,1.0,Urban,Y
+LP002140,Female,Yes,0,Not Graduate,No,4423,1096,124.0,360.0,0.0,Rural,N
+LP002141,Male,No,3+,Not Graduate,Yes,5128,0,,,1.0,Semiurban,Y
+LP002142,Male,No,0,Graduate,Yes,4928,3712,146.0,120.0,1.0,Semiurban,Y
+LP002143,Female,Yes,3+,Graduate,No,6734,0,,360.0,1.0,Semiurban,Y
+LP002144,Male,No,2,Graduate,Yes,9676,2164,283.0,360.0,1.0,Semiurban,Y
+LP002145,Male,No,3+,Graduate,,5301,2470,208.0,240.0,,Urban,Y
+LP002146,Female,No,3+,Not Graduate,No,3045,3699,191.0,180.0,1.0,Urban,Y
+LP002147,Female,Yes,2,Graduate,No,2767,0,95.0,360.0,1.0,Semiurban,Y
+LP002148,Male,Yes,1,Not Graduate,No,1919,898,78.0,300.0,1.0,Urban,Y
+LP002149,Female,No,0,Graduate,No,7900,0,134.0,360.0,1.0,Semiurban,Y
+LP002150,Female,Yes,0,Graduate,Yes,9421,2343,,360.0,1.0,Semiurban,Y
+LP002151,Male,Yes,0,Not Graduate,,3246,0,111.0,180.0,1.0,Semiurban,Y
+LP002152,Male,No,1,Graduate,Yes,6140,0,208.0,360.0,1.0,Semiurban,Y
+LP002153,Female,Yes,1,Graduate,Yes,8323,1108,180.0,360.0,0.0,Rural,N
+LP002154,Female,Yes,3+,Graduate,No,6476,3962,240.0,240.0,1.0,Semiurban,Y
+LP002155,Female,No,0,Not Graduate,No,4251,2784,164.0,360.0,1.0,Rural,Y
+LP002156,Female,No,1,Not Graduate,Yes,5001,0,119.0,360.0,0.0,Urban,N
+LP002157,Male,No,0,Not Graduate,Yes,4516,1518,121.0,360.0,1.0,Semiurban,Y
+LP002158,Female,No,0,Graduate,No,2338,3266,183.0,480.0,1.0,Semiurban,Y
+LP002159,Male,No,0,Graduate,Yes,8747,0,199.0,180.0,1.0,Semiurban,Y
+LP002160,Female,No,2,Not Graduate,Yes,3293,3929,181.0,480.0,1.0,Urban,Y
+LP002161,Male,Yes,0,Not Graduate,Yes,5918,0,112.0,360.0,1.0,Rural,Y
+LP002162,Male,Yes,0,Graduate,No,8629,4959,323.0,360.0,1.0,Urban,Y
+LP002163,Female,Yes,0,Not Graduate,Yes,4613,0,75.0,360.0,1.0,Urban,Y
+LP002164,Female,No,0,Graduate,Yes,6150,0,92.0,180.0,1.0,Rural,Y
+LP002165,Male,Yes,1,Graduate,Yes,2796,2130,163.0,480.0,1.0,Semiurban,Y
+LP002166,Female,No,3+,Graduate,No,4313,5756,220.0,480.0,1.0,Rural,Y
+LP002167,Female,No,,Not Graduate,Yes,3236,2684,,300.0,1.0,Urban,Y
+LP002168,Female,Yes,0,Not Graduate,Yes,4327,2565,120.0,360.0,1.0,Urban,Y
+LP002169,Female,No,2,Not Graduate,No,6042,0,131.0,360.0,1.0,Urban,Y
+LP002170,Male,Yes,1,Not Graduate,No,2566,2791,162.0,360.0,1.0,Semiurban,Y
+LP002171,Female,Yes,0,Not Graduate,No,2386,519,99.0,360.0,0.0,Rural,N
+LP002172,Male,No,3+,Not Graduate,Yes,2582,2444,77.0,300.0,1.0,Semiurban,Y
+LP002173,Male,No,1,Graduate,Yes,5141,0,125.0,360.0,1.0,Urban,Y
+LP002174,Male,Yes,2,Graduate,Yes,4615,0,148.0,180.0,1.0,Urban,Y
+LP002175,,Yes,3+,Not Graduate,Yes,1500,0,50.0,360.0,1.0,Rural,Y
+LP002176,Female,No,0,Graduate,Yes,5833,0,101.0,480.0,0.0,Rural,N
+LP002177,Female,No,1,Graduate,Yes,2990,3640,118.0,360.0,1.0,Urban,Y
+LP002178,Female,No,0,Graduate,No,6164,313,172.0,240.0,1.0,Urban,Y
+LP002179,Female,No,3+,Not Graduate,Yes,3036,0,83.0,360.0,0.0,Urban,N
+LP002180,Male,No,0,Graduate,No,4495,2978,231.0,120.0,1.0,Semiurban,Y
+LP002181,Female,Yes,0,Graduate,No,8680,0,159.0,360.0,1.0,Semiurban,Y
+LP002182,Female,No,0,Not Graduate,Yes,1500,0,50.0,360.0,0.0,Semiurban,N
+LP002183,Female,No,0,Not Graduate,No,3672,0,106.0,300.0,1.0,Rural,Y
+LP002184,Female,No,2,Graduate,No,5679,3507,239.0,360.0,1.0,Rural,Y
+LP002185,Female,,0,Graduate,Yes,6426,0,119.0,180.0,1.0,Semiurban,Y
+LP002186,Male,Yes,2,Not Graduate,Yes,2372,0,65.0,,1.0,Rural,Y
+LP002187,Male,Yes,0,Graduate,Yes,5361,1305,223.0,240.0,1.0,Semiurban,Y
+LP002188,Male,Yes,0,Graduate,No,8152,0,208.0,360.0,1.0,Urban,Y
+LP002189,Male,No,0,Graduate,No,6042,0,91.0,240.0,1.0,Urban,Y
+LP002190,Male,Yes,2,Graduate,Yes,9802,0,210.0,480.0,1.0,Urban,Y
+LP002191,Female,No,0,Not Graduate,Yes,3409,0,107.0,360.0,0.0,Semiurban,N
+LP002192,Female,No,2,Graduate,Yes,4583,0,100.0,360.0,1.0,Semiurban,Y
+LP002193,Female,Yes,3+,Graduate,No,2972,0,99.0,360.0,1.0,Semiurban,Y
+LP002194,Female,No,0,Not Graduate,No,1500,0,50.0,360.0,0.0,Semiurban,N
+LP002195,Male,No,0,Not Graduate,No,3900,3263,228.0,480.0,1.0,Rural,Y
+LP002196,Male,Yes,2,Not Graduate,No,1500,3842,173.0,360.0,1.0,Rural,Y
+LP002197,Female,No,0,Graduate,Yes,5033,2720,144.0,180.0,1.0,Rural,Y
+LP002198,Male,Yes,0,Graduate,No,9224,3845,419.0,300.0,1.0,Urban,Y
+LP002199,Female,No,3+,Graduate,No,5462,1163,107.0,480.0,1.0,Urban,Y
+LP002200,Female,Yes,0,Not Graduate,Yes,1500,0,50.0,360.0,1.0,Urban,Y
+LP002201,Female,Yes,1,Not Graduate,No,2421,2183,143.0,360.0,1.0,Rural,Y
+LP002202,Male,No,0,Graduate,Yes,4025,2303,182.0,480.0,1.0,Rural,Y
+LP002203,Female,No,1,Not Graduate,Yes,3615,2162,198.0,360.0,1.0,Semiurban,Y
+LP002204,Male,Yes,0,Not Graduate,Yes,2524,0,82.0,360.0,1.0,Urban,Y
+LP002205,Female,No,,Not Graduate,Yes,3752,0,114.0,360.0,,Rural,Y
+LP002206,Male,No,0,Graduate,No,6883,0,188.0,360.0,1.0,Rural,Y
+LP002207,Female,Yes,2,Graduate,Yes,3819,0,61.0,360.0,1.0,Semiurban,Y
+LP002208,Female,No,2,Graduate,No,8821,0,157.0,120.0,1.0,Semiurban,Y
+LP002209,Female,No,2,Graduate,No,5802,2528,217.0,360.0,1.0,Rural,Y
+LP002210,Female,Yes,2,Not Graduate,No,4562,0,80.0,480.0,0.0,Urban,N
+LP002211,Female,No,0,Not Graduate,,3849,3929,217.0,360.0,1.0,Rural,Y
+LP002212,Female,No,1,Graduate,Yes,6574,1581,238.0,360.0,1.0,Urban,Y
+LP002213,Male,Yes,0,Not Graduate,No,4042,0,93.0,360.0,1.0,Rural,Y
+LP002214,Female,No,1,Graduate,Yes,3712,0,64.0,480.0,0.0,Rural,N
+LP002215,Male,Yes,1,Graduate,No,6217,0,120.0,300.0,1.0,Urban,Y
+LP002216,,No,0,Not Graduate,Yes,3450,2187,117.0,120.0,1.0,Semiurban,Y
+LP002217,Male,Yes,1,Graduate,Yes,5742,0,86.0,360.0,1.0,Semiurban,Y
+LP002218,Male,No,0,Graduate,No,4902,0,110.0,360.0,1.0,Urban,Y
+LP002219,,No,3+,Not Graduate,Yes,3639,2739,153.0,360.0,1.0,Semiurban,Y
+LP002220,Male,Yes,,Not Graduate,Yes,1958,4398,206.0,300.0,1.0,Semiurban,Y
+LP002221,Male,No,0,Graduate,Yes,4267,3954,268.0,300.0,0.0,Semiurban,N
+LP002222,Female,Yes,0,Not Graduate,No,4140,0,94.0,360.0,1.0,Rural,Y
+LP002223,Male,Yes,1,Graduate,Yes,4707,5162,317.0,480.0,1.0,Urban,Y
+LP002224,Male,Yes,0,Graduate,Yes,3612,3878,223.0,360.0,1.0,Rural,Y
+LP002225,Male,Yes,0,Not Graduate,No,5000,1494,212.0,360.0,1.0,Urban,Y
+LP002226,Male,No,,Graduate,Yes,8784,2124,262.0,360.0,1.0,Semiurban,Y
+LP002227,Female,Yes,2,Graduate,Yes,6577,0,187.0,120.0,1.0,Rural,Y
+LP002228,Male,Yes,1,Graduate,Yes,6520,2298,286.0,360.0,1.0,Semiurban,Y
+LP002229,Male,No,3+,Graduate,Yes,7621,3690,352.0,480.0,1.0,Urban,Y
+LP002230,Female,No,2,Graduate,No,2502,0,67.0,360.0,1.0,Rural,Y
+LP002231,Female,Yes,0,Not Graduate,No,5456,0,125.0,360.0,1.0,Rural,Y
+LP002232,Female,No,0,Not Graduate,Yes,1500,4048,181.0,360.0,1.0,Rural,Y
+LP002233,Male,Yes,0,Graduate,No,8253,863,288.0,240.0,1.0,Semiurban,Y
+LP002234,Male,No,0,Not Graduate,Yes,2883,841,96.0,,0.0,Semiurban,N
+LP002235,Male,Yes,1,Not Graduate,No,3177,0,94.0,360.0,1.0,Semiurban,Y
+LP002236,Female,Yes,1,Not Graduate,Yes,3037,0,84.0,240.0,1.0,Semiurban,Y
+LP002237,Male,Yes,0,Graduate,No,7559,0,174.0,360.0,1.0,Semiurban,Y
+LP002238,Male,Yes,0,Not Graduate,,5465,0,172.0,360.0,0.0,Urban,N
+LP002239,Female,No,1,Graduate,No,8791,0,197.0,360.0,1.0,Semiurban,Y
+LP002240,Male,No,3+,Not Graduate,No,2656,0,,360.0,1.0,Rural,Y
+LP002241,Female,No,3+,Not Graduate,Yes,3186,0,109.0,360.0,1.0,Urban,Y
+LP002242,Male,Yes,2,Graduate,No,2633,0,57.0,360.0,0.0,Rural,N
+LP002243,Female,Yes,1,Graduate,Yes,4388,3947,223.0,360.0,1.0,Urban,Y
+LP002244,Male,No,0,Not Graduate,,5923,0,102.0,360.0,1.0,Urban,Y
+LP002245,Male,Yes,0,Not Graduate,No,1648,0,50.0,360.0,,Urban,Y
+LP002246,Female,Yes,2,Graduate,No,4815,0,104.0,360.0,0.0,Rural,N
+LP002247,Male,Yes,0,Graduate,Yes,5947,0,132.0,360.0,1.0,Urban,Y
+LP002248,Female,Yes,0,Graduate,No,6560,0,190.0,180.0,1.0,Urban,Y
+LP002249,,No,0,Graduate,Yes,4380,0,79.0,360.0,0.0,Semiurban,N
+LP002250,Female,No,0,Graduate,No,6848,0,108.0,300.0,1.0,Rural,Y
+LP002251,Male,No,0,Graduate,Yes,5052,2478,152.0,360.0,1.0,Rural,Y
+LP002252,Male,No,2,Graduate,No,7092,0,136.0,240.0,1.0,Semiurban,Y
+LP002253,Male,Yes,1,Graduate,Yes,6012,0,209.0,180.0,1.0,Urban,Y
+LP002254,Female,Yes,2,Not Graduate,Yes,2845,2335,82.0,360.0,0.0,Rural,N
+LP002255,,No,0,Graduate,Yes,5823,0,,360.0,1.0,Rural,Y
+LP002256,Male,Yes,1,Not Graduate,No,2944,2111,119.0,120.0,1.0,Urban,Y
+LP002257,Male,Yes,0,Not Graduate,No,5897,0,183.0,480.0,,Rural,Y
+LP002258,Female,,0,Not Graduate,Yes,4341,0,73.0,360.0,1.0,Rural,Y
+LP002259,Male,No,1,Not Graduate,No,3056,3545,129.0,480.0,1.0,Rural,Y
+LP002260,Female,No,0,Not Graduate,No,2999,0,80.0,360.0,1.0,Urban,Y
+LP002261,Male,No,0,Not Graduate,No,5259,0,127.0,360.0,1.0,Urban,Y
+LP002262,Male,Yes,1,Not Graduate,Yes,4054,2339,199.0,360.0,1.0,Rural,Y
+LP002263,Female,No,0,Graduate,No,6895,0,155.0,360.0,0.0,Rural,N
+LP002264,Female,No,3+,Not Graduate,No,1500,0,50.0,360.0,1.0,Rural,Y
+LP002265,Female,No,0,Graduate,Yes,3746,0,116.0,180.0,0.0,Urban,N
+LP002266,Female,,2,Not Graduate,Yes,1709,0,50.0,180.0,1.0,Urban,Y
+LP002267,Female,No,0,Graduate,Yes,6285,5098,300.0,300.0,1.0,Semiurban,Y
+LP002268,Male,No,2,Graduate,No,10462,0,285.0,,1.0,Urban,Y
+LP002269,Female,No,0,Graduate,No,7276,0,176.0,240.0,1.0,Urban,Y
+LP002270,Male,Yes,1,Not Graduate,No,4251,0,83.0,360.0,1.0,Rural,Y
+LP002271,,No,0,Not Graduate,Yes,1500,1685,79.0,360.0,1.0,Semiurban,Y
+LP002272,Female,No,1,Not Graduate,Yes,2318,1568,104.0,360.0,,Rural,N
+LP002273,Male,No,0,Not Graduate,Yes,3247,1791,166.0,360.0,1.0,Rural,Y
+LP002274,Male,Yes,0,Graduate,No,2041,3621,125.0,120.0,1.0,Rural,Y
+LP002275,,No,0,Graduate,No,3854,0,134.0,360.0,0.0,Urban,N
+LP002276,Male,Yes,3+,Not Graduate,Yes,3858,5611,159.0,480.0,1.0,Urban,Y
+LP002277,Female,Yes,0,Not Graduate,No,2120,0,50.0,360.0,0.0,Urban,N
+LP002278,Male,Yes,3+,Graduate,Yes,1500,0,50.0,360.0,0.0,Urban,N
+LP002279,Male,Yes,0,Graduate,No,5427,4151,177.0,240.0,1.0,Rural,Y
+LP002280,Male,Yes,0,Graduate,Yes,9916,655,227.0,240.0,1.0,Rural,Y
+LP002281,Male,No,0,Graduate,No,6993,0,123.0,360.0,1.0,Rural,Y
+LP002282,Male,No,0,Graduate,Yes,5069,0,137.0,120.0,0.0,Rural,N
+LP002283,Female,No,1,Not Graduate,No,3341,6466,332.0,360.0,1.0,Semiurban,Y
+LP002284,Female,No,0,Not Graduate,Yes,1500,2880,109.0,360.0,0.0,Urban,N
+LP002285,Female,Yes,1,Not Graduate,No,4201,0,94.0,360.0,1.0,Urban,Y
+LP002286,Male,No,3+,Graduate,No,8171,0,145.0,480.0,1.0,Rural,Y
+LP002287,Female,No,3+,Not Graduate,Yes,3646,0,58.0,480.0,1.0,Semiurban,Y
+LP002288,Male,No,0,Not Graduate,No,3962,0,82.0,360.0,1.0,Semiurban,Y
+LP002289,Female,Yes,0,Graduate,No,5216,2903,148.0,,1.0,Urban,Y
+LP002290,Male,Yes,0,Not Graduate,Yes,2985,0,64.0,360.0,1.0,Rural,Y
+LP002291,Male,Yes,3+,Not Graduate,No,4432,1945,100.0,360.0,1.0,Semiurban,Y
+LP002292,Male,No,0,Not Graduate,No,4065,0,122.0,240.0,1.0,Semiurban,Y
+LP002293,Male,Yes,0,Graduate,Yes,5941,0,112.0,360.0,1.0,Urban,Y
+LP002294,Male,Yes,3+,Graduate,Yes,8252,0,203.0,180.0,1.0,Rural,Y
+LP002295,Female,Yes,0,Not Graduate,No,3422,0,118.0,360.0,1.0,Rural,Y
+LP002296,Female,No,0,Not Graduate,Yes,5392,0,83.0,360.0,1.0,Rural,Y
+LP002297,Female,Yes,3+,Not Graduate,No,2141,0,50.0,300.0,1.0,Urban,Y
+LP002298,Male,Yes,1,Not Graduate,No,2519,1606,96.0,360.0,0.0,Urban,N
+LP002299,Male,No,3+,Graduate,No,8748,0,206.0,360.0,1.0,Urban,Y
+LP002300,Female,Yes,0,Not Graduate,,1500,7206,201.0,360.0,1.0,Rural,Y
+LP002301,Female,Yes,1,Not Graduate,Yes,5084,0,84.0,360.0,1.0,Urban,Y
+LP002302,Male,Yes,3+,Graduate,No,6446,0,113.0,480.0,1.0,Rural,Y
+LP002303,Female,Yes,0,Not Graduate,No,3417,0,119.0,180.0,1.0,Urban,Y
+LP002304,Male,Yes,3+,Not Graduate,Yes,3928,0,81.0,360.0,1.0,Urban,Y
+LP002305,Male,No,1,Not Graduate,Yes,4281,3467,224.0,180.0,1.0,Semiurban,Y
+LP002306,Female,No,1,Not Graduate,No,4333,0,109.0,300.0,1.0,Semiurban,Y
+LP002307,Male,No,1,Graduate,Yes,6179,0,179.0,120.0,1.0,Urban,Y
+LP002308,Male,No,0,Graduate,No,5605,2273,226.0,360.0,1.0,Semiurban,Y
+LP002309,Female,Yes,3+,Graduate,No,5610,0,105.0,180.0,1.0,Urban,Y
+LP002310,Female,Yes,2,Not Graduate,No,5200,3390,277.0,360.0,1.0,Rural,Y
+LP002311,Female,Yes,0,Graduate,No,1500,0,50.0,480.0,0.0,Urban,N
+LP002312,Female,No,3+,Graduate,No,7311,0,,360.0,1.0,Rural,Y
+LP002313,Male,Yes,0,Graduate,,6389,0,182.0,360.0,1.0,Semiurban,Y
+LP002314,Male,No,2,Graduate,No,5962,1917,211.0,300.0,1.0,Rural,Y
+LP002315,Male,No,2,Not Graduate,No,5186,3921,247.0,300.0,1.0,Rural,Y
+LP002316,,No,3+,Graduate,Yes,4454,3110,201.0,360.0,1.0,Urban,Y
+LP002317,Female,Yes,0,Not Graduate,Yes,2042,430,76.0,300.0,1.0,Semiurban,Y
+LP002318,Female,Yes,0,Graduate,No,4746,3793,274.0,480.0,1.0,Rural,Y
+LP002319,Male,Yes,1,Graduate,No,7906,3269,379.0,120.0,1.0,Urban,Y
+LP002320,Male,No,1,Not Graduate,Yes,4587,3274,150.0,240.0,,Urban,Y
+LP002321,Male,Yes,3+,Graduate,Yes,4717,3147,128.0,360.0,1.0,Rural,Y
+LP002322,Female,No,0,Not Graduate,Yes,4700,0,128.0,360.0,1.0,Rural,Y
+LP002323,Female,Yes,0,Not Graduate,Yes,4631,4283,244.0,480.0,1.0,Urban,Y
+LP002324,Female,Yes,0,Graduate,No,7416,3027,314.0,360.0,1.0,Rural,Y
+LP002325,Female,Yes,2,Not Graduate,Yes,5105,0,139.0,360.0,1.0,Semiurban,Y
+LP002326,Male,No,1,Not Graduate,No,3460,0,77.0,360.0,1.0,Urban,Y
+LP002327,Female,Yes,3+,Not Graduate,No,2177,0,69.0,480.0,0.0,Rural,N
+LP002328,Male,Yes,0,Not Graduate,Yes,3255,1382,,360.0,0.0,Rural,N
+LP002329,Female,No,0,Graduate,Yes,4649,2283,196.0,480.0,1.0,Semiurban,Y
+LP002330,Male,No,0,Not Graduate,Yes,2311,2038,96.0,360.0,0.0,Semiurban,N
+LP002331,Female,No,0,Graduate,Yes,2212,2819,136.0,360.0,0.0,Rural,N
+LP002332,Female,No,3+,Graduate,Yes,6002,1274,120.0,120.0,1.0,Rural,Y
+LP002333,Male,No,3+,Not Graduate,Yes,4488,3906,252.0,120.0,1.0,Rural,Y
+LP002334,Male,Yes,0,Graduate,Yes,2784,1355,65.0,360.0,1.0,Rural,Y
+LP002335,Male,Yes,0,Graduate,Yes,4461,1090,85.0,300.0,0.0,Semiurban,N
+LP002336,Male,No,0,Not Graduate,Yes,4744,0,93.0,360.0,1.0,Semiurban,Y
+LP002337,Female,No,0,Not Graduate,No,3209,0,87.0,360.0,1.0,Semiurban,Y
+LP002338,Female,Yes,3+,Not Graduate,Yes,3103,0,89.0,360.0,1.0,Semiurban,Y
+LP002339,Male,Yes,2,Graduate,Yes,7270,641,234.0,360.0,1.0,Urban,Y
+LP002340,Male,Yes,1,Graduate,Yes,6119,0,133.0,360.0,1.0,Urban,Y
+LP002341,Female,No,3+,Not Graduate,No,3916,0,74.0,360.0,1.0,Urban,Y
+LP002342,Male,No,0,Not Graduate,No,5540,0,83.0,360.0,1.0,Urban,Y
+LP002343,Female,No,0,Graduate,No,3382,0,69.0,360.0,1.0,Urban,Y
+LP002344,Male,No,0,Graduate,No,1500,0,,360.0,0.0,Rural,N
+LP002345,Female,Yes,0,Graduate,No,6367,0,221.0,360.0,1.0,Semiurban,Y
+LP002346,Female,No,1,Not Graduate,No,6200,4358,162.0,360.0,1.0,Urban,Y
+LP002347,Male,Yes,1,Graduate,Yes,6419,1762,176.0,360.0,1.0,Semiurban,Y
+LP002348,Female,Yes,0,Not Graduate,No,4710,0,146.0,360.0,1.0,Semiurban,Y
+LP002349,Female,Yes,0,Graduate,Yes,4052,0,130.0,360.0,1.0,Urban,Y
+LP002350,Female,Yes,,Graduate,Yes,6952,0,224.0,300.0,1.0,Rural,Y
+LP002351,Male,No,2,Graduate,Yes,7010,0,118.0,300.0,1.0,Semiurban,Y
+LP002352,Female,Yes,0,Graduate,Yes,8120,0,162.0,360.0,1.0,Semiurban,Y
+LP002353,Male,No,1,Graduate,Yes,11519,3088,362.0,480.0,,Rural,Y
+LP002354,,No,0,Not Graduate,No,2736,2461,135.0,240.0,0.0,Semiurban,N
+LP002355,Male,No,0,Graduate,Yes,2461,1457,116.0,240.0,0.0,Urban,N
+LP002356,Male,No,0,Graduate,Yes,5181,0,172.0,300.0,1.0,Semiurban,Y
+LP002357,Female,Yes,1,Graduate,No,4951,0,91.0,120.0,1.0,Urban,Y
+LP002358,Male,Yes,2,Graduate,Yes,6304,0,108.0,300.0,1.0,Urban,Y
+LP002359,Female,No,0,Graduate,No,4355,0,118.0,360.0,1.0,Rural,Y
+LP002360,Male,Yes,0,Not Graduate,No,5181,2500,249.0,240.0,1.0,Semiurban,Y
+LP002361,Male,No,0,Graduate,Yes,5981,2008,205.0,300.0,1.0,Urban,Y
+LP002362,Male,Yes,0,Graduate,No,6310,3737,169.0,300.0,1.0,Semiurban,Y
+LP002363,Female,No,3+,Graduate,Yes,4265,1512,112.0,360.0,0.0,Semiurban,N
+LP002364,Female,Yes,2,Not Graduate,No,3044,0,62.0,360.0,0.0,Urban,N
+LP002365,Male,Yes,3+,Graduate,Yes,3308,0,99.0,360.0,0.0,Semiurban,N
+LP002366,Female,Yes,0,Not Graduate,Yes,2271,1785,121.0,,0.0,Semiurban,N
+LP002367,Female,Yes,2,Not Graduate,No,4811,0,80.0,360.0,1.0,Semiurban,Y
+LP002368,Female,No,0,Graduate,Yes,6525,0,197.0,360.0,1.0,Urban,Y
+LP002369,Female,No,0,Graduate,Yes,6387,3776,,360.0,1.0,Semiurban,Y
+LP002370,Female,Yes,0,Graduate,Yes,5725,0,177.0,360.0,1.0,Rural,Y
+LP002371,Female,Yes,2,Not Graduate,Yes,4085,2345,101.0,360.0,1.0,Rural,Y
+LP002372,Female,No,2,Graduate,Yes,6530,0,105.0,360.0,1.0,Urban,Y
+LP002373,Male,Yes,0,Not Graduate,Yes,2625,0,64.0,360.0,1.0,Urban,Y
+LP002374,Male,Yes,0,Graduate,Yes,5731,4634,184.0,360.0,1.0,Semiurban,Y
+LP002375,Female,No,0,Graduate,Yes,7852,3948,,240.0,1.0,Semiurban,Y
+LP002376,Male,Yes,0,Not Graduate,Yes,5354,0,84.0,360.0,1.0,Semiurban,Y
+LP002377,Female,No,3+,Graduate,Yes,6177,0,120.0,360.0,1.0,Rural,Y
+LP002378,Male,Yes,1,Not Graduate,No,3795,0,117.0,360.0,1.0,Semiurban,Y
+LP002379,Male,Yes,2,Not Graduate,Yes,2573,2025,115.0,240.0,1.0,Rural,Y
+LP002380,Female,Yes,1,Not Graduate,,4423,0,122.0,480.0,0.0,Rural,N
+LP002381,Male,No,0,Not Graduate,No,5305,2290,132.0,360.0,1.0,Urban,Y
+LP002382,Female,No,2,Graduate,Yes,5099,2500,144.0,360.0,1.0,Semiurban,Y
+LP002383,Male,No,,Graduate,Yes,7202,334,241.0,360.0,1.0,Urban,Y
+LP002384,Female,No,3+,Graduate,No,1500,1674,102.0,360.0,1.0,Semiurban,Y
+LP002385,Male,Yes,0,Graduate,Yes,3558,1737,114.0,360.0,0.0,Semiurban,N
+LP002386,Male,Yes,1,Not Graduate,No,3278,1820,127.0,360.0,,Semiurban,N
+LP002387,Female,Yes,3+,Graduate,No,8904,0,274.0,240.0,1.0,Urban,Y
+LP002388,Female,Yes,0,Graduate,Yes,6653,0,163.0,,1.0,Semiurban,Y
+LP002389,Male,Yes,2,Graduate,Yes,6600,3433,251.0,,1.0,Rural,Y
+LP002390,Male,Yes,0,Graduate,No,3722,0,95.0,,1.0,Urban,Y
+LP002391,Female,Yes,0,Not Graduate,No,5058,0,155.0,120.0,0.0,Semiurban,N
+LP002392,Female,Yes,3+,Graduate,Yes,5848,3505,178.0,360.0,1.0,Semiurban,Y
+LP002393,Male,No,,Graduate,Yes,3856,169,122.0,300.0,1.0,Rural,Y
+LP002394,Male,,1,Not Graduate,No,4726,0,123.0,480.0,0.0,Semiurban,N
+LP002395,Female,No,2,Graduate,Yes,6752,0,222.0,120.0,1.0,Semiurban,Y
+LP002396,Female,No,0,Graduate,No,4195,0,82.0,360.0,0.0,Semiurban,N
+LP002397,Female,No,1,Graduate,Yes,4260,4188,294.0,360.0,1.0,Urban,Y
+LP002398,Male,Yes,2,Not Graduate,No,1715,4964,122.0,360.0,1.0,Semiurban,Y
+LP002399,Female,No,3+,Not Graduate,No,2149,0,54.0,240.0,1.0,Rural,Y
+LP002400,Male,Yes,0,Graduate,No,7276,0,181.0,360.0,1.0,Semiurban,Y
+LP002401,Male,Yes,0,Graduate,No,5342,3404,266.0,360.0,1.0,Semiurban,Y
+LP002402,Female,Yes,3+,Not Graduate,Yes,2683,0,50.0,360.0,1.0,Urban,Y
+LP002403,Male,No,1,Graduate,Yes,5674,0,160.0,480.0,0.0,Semiurban,N
+LP002404,Male,,2,Not Graduate,Yes,3561,996,155.0,360.0,1.0,Urban,Y
+LP002405,Female,No,0,Graduate,No,7481,1730,204.0,360.0,1.0,Rural,Y
+LP002406,Female,No,0,Graduate,Yes,5542,0,136.0,360.0,1.0,Semiurban,Y
+LP002407,Male,No,1,Graduate,No,4011,0,122.0,360.0,0.0,Urban,N
+LP002408,Female,No,1,Graduate,Yes,5617,6118,214.0,360.0,1.0,Urban,Y
+LP002409,Female,No,0,Graduate,Yes,7569,2471,303.0,360.0,0.0,Urban,N
+LP002410,Male,Yes,3+,Not Graduate,Yes,3105,2533,116.0,300.0,0.0,Semiurban,N
+LP002411,Male,No,0,Graduate,Yes,7094,728,,,1.0,Semiurban,Y
+LP002412,Male,No,0,Not Graduate,No,5171,0,106.0,240.0,1.0,Semiurban,Y
+LP002413,Female,No,1,Graduate,No,7430,0,230.0,360.0,,Rural,Y
+LP002414,Female,Yes,3+,Graduate,No,7436,0,250.0,360.0,0.0,Rural,N
+LP002415,Male,Yes,3+,Not Graduate,No,4157,2529,123.0,360.0,1.0,Rural,Y
+LP002416,Male,No,0,Graduate,Yes,7345,0,134.0,360.0,1.0,Urban,Y
+LP002417,Female,Yes,0,Not Graduate,No,4387,0,84.0,180.0,1.0,Semiurban,Y
+LP002418,Male,Yes,3+,Not Graduate,Yes,2968,0,68.0,360.0,1.0,Urban,Y
+LP002419,Male,Yes,0,Not Graduate,Yes,2639,0,67.0,480.0,1.0,Rural,Y
+LP002420,Male,Yes,0,Graduate,Yes,6203,4823,362.0,360.0,1.0,Urban,Y
+LP002421,Female,Yes,1,Not Graduate,No,1641,298,55.0,360.0,1.0,Rural,Y
+LP002422,Male,Yes,2,Graduate,No,6329,0,137.0,360.0,1.0,Rural,Y
+LP002423,Female,No,1,Graduate,No,6101,0,98.0,360.0,1.0,Rural,Y
+LP002424,Male,Yes,0,Graduate,No,6346,2865,153.0,360.0,1.0,Urban,Y
+LP002425,Male,Yes,3+,Not Graduate,Yes,3165,4734,203.0,360.0,1.0,Urban,Y
+LP002426,Male,Yes,0,Graduate,Yes,2798,1257,72.0,360.0,1.0,Rural,Y
+LP002427,Female,Yes,0,Not Graduate,Yes,3345,35,59.0,480.0,1.0,Rural,Y
+LP002428,Male,No,3+,Not Graduate,No,3236,4992,172.0,360.0,1.0,Semiurban,Y
+LP002429,Male,Yes,0,Not Graduate,No,3531,2846,191.0,120.0,1.0,Semiurban,Y
+LP002430,Male,Yes,3+,Not Graduate,No,1609,0,50.0,360.0,0.0,Semiurban,N
+LP002431,Female,No,0,Graduate,Yes,4767,1937,189.0,360.0,1.0,Semiurban,Y
+LP002432,Male,No,0,Graduate,Yes,5364,0,142.0,360.0,0.0,Semiurban,N
+LP002433,Female,Yes,0,Graduate,Yes,8563,0,247.0,360.0,1.0,Semiurban,Y
+LP002434,Female,No,2,Not Graduate,No,4336,832,80.0,240.0,1.0,Rural,Y
+LP002435,Female,No,0,Graduate,No,6493,0,148.0,240.0,1.0,Semiurban,Y
+LP002436,Male,No,2,Graduate,Yes,6996,4210,370.0,360.0,1.0,Urban,Y
+LP002437,Male,No,0,Not Graduate,No,5870,0,198.0,360.0,0.0,Semiurban,N
+LP002438,Male,Yes,0,Not Graduate,Yes,1977,0,68.0,360.0,1.0,Semiurban,Y
+LP002439,Male,No,0,Not Graduate,No,2283,0,50.0,360.0,0.0,Semiurban,N
+LP002440,Male,Yes,0,Graduate,Yes,3484,2148,97.0,360.0,0.0,Rural,N
+LP002441,Female,Yes,0,Graduate,Yes,6932,3981,209.0,360.0,1.0,Rural,Y
+LP002442,Female,Yes,0,Graduate,No,5848,2020,151.0,360.0,1.0,Semiurban,Y
+LP002443,Male,No,0,Not Graduate,Yes,3727,0,,480.0,1.0,Urban,Y
+LP002444,Male,No,3+,Graduate,Yes,4329,5634,184.0,360.0,1.0,Semiurban,Y
+LP002445,Female,Yes,1,Graduate,No,2784,0,61.0,300.0,1.0,Semiurban,Y
+LP002446,,No,0,Graduate,No,6369,5535,395.0,360.0,1.0,Rural,Y
+LP002447,Female,No,0,Not Graduate,No,3510,2214,101.0,360.0,1.0,Semiurban,Y
+LP002448,Female,No,2,Not Graduate,No,2963,2229,110.0,360.0,0.0,Semiurban,N
+LP002449,Female,Yes,3+,Not Graduate,No,5559,0,187.0,120.0,0.0,Urban,N
+LP002450,Female,Yes,1,Graduate,Yes,1576,4800,112.0,360.0,1.0,Urban,Y
+LP002451,Male,Yes,0,Not Graduate,No,1500,0,50.0,360.0,1.0,Semiurban,Y
+LP002452,Female,No,0,Not Graduate,No,3100,1856,172.0,360.0,1.0,Rural,Y
+LP002453,Male,No,0,Not Graduate,No,4382,102,80.0,120.0,1.0,Rural,Y
+LP002454,Male,No,0,Graduate,Yes,6924,5536,229.0,360.0,1.0,Urban,Y
+LP002455,Male,Yes,0,Graduate,Yes,3273,2784,166.0,180.0,0.0,Semiurban,N
+LP002456,Female,No,0,Not Graduate,No,2507,0,50.0,360.0,1.0,Semiurban,Y
+LP002457,Male,Yes,3+,Not Graduate,No,4138,0,123.0,360.0,0.0,Semiurban,N
+LP002458,Male,Yes,0,Graduate,No,6038,0,169.0,300.0,1.0,Urban,Y
+LP002459,Male,No,3+,Not Graduate,Yes,2537,0,72.0,240.0,1.0,Semiurban,Y
+LP002460,Male,Yes,0,Graduate,Yes,6975,5206,320.0,,1.0,Semiurban,Y
+LP002461,Male,No,2,Graduate,No,5618,0,146.0,300.0,1.0,Urban,Y
+LP002462,Male,Yes,0,Not Graduate,No,4579,0,113.0,360.0,1.0,Semiurban,Y
+LP002463,Male,,0,Graduate,No,3413,0,68.0,360.0,1.0,Rural,Y
+LP002464,Male,No,1,Not Graduate,,2065,0,50.0,180.0,1.0,Urban,Y
+LP002465,Female,No,2,Graduate,No,6944,4726,365.0,240.0,1.0,Semiurban,Y
+LP002466,Male,Yes,0,Graduate,Yes,6711,2030,200.0,360.0,1.0,Urban,Y
+LP002467,Male,No,2,Not Graduate,No,3498,624,103.0,360.0,1.0,Rural,Y
+LP002468,Female,No,0,Not Graduate,Yes,4406,3823,275.0,360.0,1.0,Urban,Y
+LP002469,Female,Yes,3+,Graduate,No,5095,0,83.0,360.0,1.0,Urban,Y
+LP002470,Male,Yes,2,Graduate,No,5059,2898,134.0,240.0,1.0,Rural,Y
+LP002471,Male,Yes,1,Graduate,Yes,5126,2400,262.0,180.0,1.0,Semiurban,Y
+LP002472,Male,Yes,0,Graduate,,10199,0,185.0,360.0,1.0,Semiurban,Y
+LP002473,Male,Yes,0,Graduate,Yes,5505,0,126.0,240.0,0.0,Urban,N
+LP002474,Male,No,0,Not Graduate,No,2962,1528,85.0,360.0,,Semiurban,N
+LP002475,Male,No,0,Graduate,Yes,7488,2228,234.0,360.0,1.0,Rural,Y
+LP002476,Female,Yes,0,Not Graduate,Yes,2525,4481,200.0,360.0,1.0,Urban,Y
+LP002477,Female,,0,Not Graduate,No,5629,0,179.0,360.0,1.0,Semiurban,Y
+LP002478,Female,,2,Graduate,Yes,4799,0,92.0,360.0,1.0,Semiurban,Y
+LP002479,Female,Yes,2,Graduate,No,8015,0,164.0,360.0,1.0,Rural,Y
+LP002480,Female,No,2,Graduate,Yes,4630,3685,167.0,180.0,1.0,Semiurban,Y
+LP002481,Female,Yes,0,Not Graduate,Yes,1500,0,50.0,,1.0,Urban,Y
+LP002482,Male,,0,Graduate,No,7785,0,136.0,300.0,1.0,Semiurban,Y
+LP002483,Female,No,3+,Graduate,Yes,3577,0,104.0,300.0,0.0,Urban,N
+LP002484,Female,No,3+,Not Graduate,,4596,0,,360.0,1.0,Rural,Y
+LP002485,Female,No,0,Graduate,Yes,6028,0,191.0,240.0,1.0,Rural,Y
+LP002486,Male,Yes,2,Graduate,Yes,4092,0,127.0,360.0,1.0,Rural,Y
+LP002487,Female,No,2,Graduate,No,5185,0,131.0,,0.0,Semiurban,N
+LP002488,Female,No,0,Graduate,Yes,7372,2658,291.0,360.0,1.0,Urban,Y
+LP002489,Male,Yes,0,Graduate,No,7168,0,114.0,360.0,1.0,Rural,Y
+LP002490,Female,No,0,Not Graduate,Yes,6464,0,122.0,120.0,1.0,Rural,Y
+LP002491,Female,No,0,Not Graduate,No,1500,0,50.0,360.0,0.0,Rural,N
+LP002492,Male,No,0,Not Graduate,No,5925,2656,281.0,360.0,,Urban,Y
+LP002493,Male,No,0,Graduate,,4202,0,98.0,360.0,1.0,Rural,Y
+LP002494,Male,Yes,0,Not Graduate,No,1504,0,50.0,120.0,0.0,Semiurban,N
+LP002495,Male,No,1,Not Graduate,Yes,3216,3882,206.0,360.0,1.0,Urban,Y
+LP002496,Female,No,3+,Not Graduate,No,3308,4766,225.0,240.0,1.0,Semiurban,Y
+LP002497,Female,No,1,Not Graduate,Yes,1500,0,50.0,180.0,1.0,Urban,Y
+LP002498,Female,No,1,Graduate,Yes,5975,621,199.0,360.0,1.0,Urban,Y
+LP002499,Female,Yes,3+,Not Graduate,Yes,4045,0,127.0,300.0,1.0,Rural,Y
